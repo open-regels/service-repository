@@ -1,0 +1,34 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1>
+    a cprmv:RuleSet ;
+    cprmv:id "DMN1.3_PLACEHOLDER_2026-03-01_1" ;
+    dct:title "Beslismodel subsidie thuisbatterij"@nl ;
+    cprmv:hasMethod cprmvmethods:dmn13 ;
+    cprmv:validFrom "2026-03-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/CVDR750157_1> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,recht-op-subsidie> <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,subsidiebedrag> ) .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,recht-op-subsidie>
+    a cprmv:Rule ;
+    cprmv:id "recht-op-subsidie" ;
+    cprmv:definition "heeftZonnepanelen = true and opslagcapaciteit > 0" ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/CVDR750157_1,Artikel%2010.> .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,subsidiebedrag>
+    a cprmv:Rule ;
+    cprmv:id "subsidiebedrag" ;
+    cprmv:definition "min(aanschafprijs * percentage, maximumbedrag)" ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/CVDR750157_1,Artikel%205.> .
+
+cprmvmethods:dmn13
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:FormalisationMethod ,
+                     cprmv:PublicationMethod ;
+    cprmv:id "DMN 1.3"@en ,
+             "DMN 1.3"@nl .
