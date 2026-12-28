@@ -1,0 +1,26 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1" ;
+    dct:title "Uitleg subsidie thuisbatterij"@nl ;
+    cprmv:hasMethod cprmvp:pra-explanation ;
+    cprmv:validFrom "2026-03-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1,uitleg-recht-op-subsidie> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1,uitleg-recht-op-subsidie>
+    a cprmv:Rule ;
+    cprmv:id "uitleg-recht-op-subsidie" ;
+    cprmv:definition "U krijgt subsidie als u zonnepanelen heeft en een thuisbatterij aanschaft." ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,recht-op-subsidie> .
+
+cprmvp:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en .
