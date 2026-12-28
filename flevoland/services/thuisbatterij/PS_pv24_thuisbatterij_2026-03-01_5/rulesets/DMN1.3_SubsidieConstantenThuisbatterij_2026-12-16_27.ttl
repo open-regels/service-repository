@@ -1,0 +1,101 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27>
+    a cprmv:RuleSet ;
+    cprmv:id "DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27" ;
+    dct:title "DMN 1.3 DMN1.3_SubsidieConstantenThuisbatterij" ;
+    cprmv:hasMethod cprmvmethods:dmn13 ;
+    cprmv:validFrom "2026-01-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BehaalbareHoogteSubsidie> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BerekenBasisHoogteSubsidie> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BerekenBeschikbaarSubsidiePlafond> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,SubsidieConstantenThuisbatterij> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,jaarGebondenBudget> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,RechtOpSubsidieThuisbatterij> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_04cuqa0> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_1wzaium> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_0w9g4pp> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_18dsvrq> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_1f43kne> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_AanvragerFailliet> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_ProvincieWoning> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_RelatieTotWoning> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_ToestemmingEigenaar> <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_RekeningNaamKomtOvereen> ) .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BehaalbareHoogteSubsidie>
+    a cprmv:Rule ;
+    cprmv:id "BehaalbareHoogteSubsidie" ;
+    cprmv:definition "basisHoogteSubsidie <= beschikbaarSubsidiePlafond basisHoogteSubsidie > beschikbaarSubsidiePlafond beschikbaarSubsidiePlafond" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BerekenBasisHoogteSubsidie>
+    a cprmv:Rule ;
+    cprmv:id "BerekenBasisHoogteSubsidie" ;
+    cprmv:definition "gemaakteKosten >= minimaleNoodzakelijkeKosten / subsidiePercentage if subsidiePercentage * gemaakteKosten > subsidieMaximum then subsidieMaximum else if subsidiePercentage * gemaakteKosten < subsidieMinimum then subsidieMinimum else subsidiePercentage * gemaakteKosten < minimaleNoodzakelijkeKosten / subsidiePercentage 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,BerekenBeschikbaarSubsidiePlafond>
+    a cprmv:Rule ;
+    cprmv:id "BerekenBeschikbaarSubsidiePlafond" ;
+    cprmv:definition "aanvraagDatum aanvragerType reedsGesubsidieerdEigenaren reedsGesubsidieerdHuurders date(aanvraagDatum) >= date(2026-01-12) and date(aanvraagDatum) <= date(2026-09-30) eigenaar - - if plafondEigenaren - reedsGesubsidieerdEigenaren > 0 then plafondEigenaren - reedsGesubsidieerdEigenaren else 0 date(aanvraagDatum) >= date(2026-01-12) and date(aanvraagDatum) <= date(2026-09-30) huurder - - if plafondHuurders - reedsGesubsidieerdHuurders > 0 then plafondHuurders - reedsGesubsidieerdHuurders else 0 date(aanvraagDatum) >= date(2026-10-01) and date(aanvraagDatum) <= date(2026-12-31) - - - if plafondEigenaren + plafondHuurders - reedsGesubsidieerdEigenaren - reedsGesubsidieerdHuurders > 0 then plafondEigenaren + plafondHuurders - reedsGesubsidieerdEigenaren - reedsGesubsidieerdHuurders else 0 date(2027-01-01) <= date(aanvraagDatum)   and date(aanvraagDatum) <= date(2027-09-30) eigenaar - - if plafondEigenaren - reedsGesubsidieerdEigenaren > 0 then plafondEigenaren - reedsGesubsidieerdEigenaren else 0 date(aanvraagDatum) >= date(2027-01-01) and date(aanvraagDatum) <= date(2027-09-30) huurder - - if plafondHuurders - reedsGesubsidieerdHuurders > 0 then plafondHuurders - reedsGesubsidieerdHuurders else 0 date(aanvraagDatum) >= date(2027-10-01) and date(aanvraagDatum) <= date(2027-12-31) - - - if 1000000 - reedsGesubsidieerdEigenaren - reedsGesubsidieerdHuurders > 0 then 1000000 - reedsGesubsidieerdEigenaren - reedsGesubsidieerdHuurders else 0 - - - - 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,SubsidieConstantenThuisbatterij>
+    a cprmv:Rule ;
+    cprmv:id "SubsidieConstantenThuisbatterij" ;
+    cprmv:definition "0.25 750 1250 750" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,jaarGebondenBudget>
+    a cprmv:Rule ;
+    cprmv:id "jaarGebondenBudget" ;
+    cprmv:definition "date(aanvraagDatum).year 2026 437500 437500 2027 437500 437500" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,RechtOpSubsidieThuisbatterij>
+    a cprmv:Rule ;
+    cprmv:id "RechtOpSubsidieThuisbatterij" ;
+    cprmv:definition "aanvragerFailliet provincieWoning relatieTotWoning toestemmingEigenaar rekeningNaamKomtOvereen true - - - - false Aanvrager is failliet false not(Flevoland) - - - false Woning ligt niet in Flevoland false Flevoland not(eigenaar, huurder) - - false Aanvrager is geen eigenaar of huurder false Flevoland huurder false - false Huurder heeft geen toestemming van eigenaar - - false false Aanvrager staat niet op de energierekening false Flevoland eigenaar - true true Aanvrager heeft recht op subsidie false Flevoland huurder true true true Aanvrager heeft recht op subsidie; huurder met toestemming eigenaar - - - - - false Niet alle voorwaarden zijn vervuld" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_04cuqa0>
+    a cprmv:Rule ;
+    cprmv:id "InputData_04cuqa0" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_1wzaium>
+    a cprmv:Rule ;
+    cprmv:id "InputData_1wzaium" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_0w9g4pp>
+    a cprmv:Rule ;
+    cprmv:id "InputData_0w9g4pp" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_18dsvrq>
+    a cprmv:Rule ;
+    cprmv:id "InputData_18dsvrq" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_1f43kne>
+    a cprmv:Rule ;
+    cprmv:id "InputData_1f43kne" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_AanvragerFailliet>
+    a cprmv:Rule ;
+    cprmv:id "InputData_AanvragerFailliet" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_ProvincieWoning>
+    a cprmv:Rule ;
+    cprmv:id "InputData_ProvincieWoning" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_RelatieTotWoning>
+    a cprmv:Rule ;
+    cprmv:id "InputData_RelatieTotWoning" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_ToestemmingEigenaar>
+    a cprmv:Rule ;
+    cprmv:id "InputData_ToestemmingEigenaar" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27,InputData_RekeningNaamKomtOvereen>
+    a cprmv:Rule ;
+    cprmv:id "InputData_RekeningNaamKomtOvereen" ;
+    cprmv:definition "" .
+
+cprmvmethods:dmn13
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:FormalisationMethod ,
+                     cprmv:PublicationMethod ;
+    cprmv:id "DMN 1.3"@en ,
+             "DMN 1.3"@nl .
