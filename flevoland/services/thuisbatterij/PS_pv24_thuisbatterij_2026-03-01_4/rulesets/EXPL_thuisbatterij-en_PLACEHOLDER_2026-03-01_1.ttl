@@ -1,0 +1,27 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1" ;
+    dct:title "Explanation home battery subsidy"@en ;
+    cprmv:hasMethod cprmvmethods:pra-explanation ;
+    cprmv:validFrom "2026-03-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1,explanation-right-to-subsidy> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1,explanation-right-to-subsidy>
+    a cprmv:Rule ;
+    cprmv:id "explanation-right-to-subsidy" ;
+    cprmv:definition "You get the subsidy if you have solar panels and buy a home battery." ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1,recht-op-subsidie> .
+
+cprmvmethods:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en ,
+             "pra-explanation"@nl .
