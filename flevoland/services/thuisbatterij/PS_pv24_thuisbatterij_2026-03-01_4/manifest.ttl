@@ -1,0 +1,40 @@
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+
+<>
+    a dcat:Dataset ;
+    dct:title "Service model package: Subsidie thuisbatterij"@nl ;
+    dct:subject <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    dct:hasPart <service-description.ttl> ,
+                <catalog.ttl> ,
+                <organisation.ttl> ,
+                <rulesets/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1.ttl> ,
+                <rulesets/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27.ttl> ,
+                <rulesets/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27.dmn> ,
+                <external/CVDR750157_1.ttl> ,
+                <external/DMN1.3_PLACEHOLDER_2026-03-01_1.ttl> .
+
+<rulesets/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_PLACEHOLDER_2026-03-01_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_PLACEHOLDER_2026-03-01_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27> ;
+    dct:format "text/turtle" .
+
+<rulesets/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27.dmn>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_SubsidieConstantenThuisbatterij_2026-12-16_27> ;
+    dct:format "application/xml" .
+
+<external/CVDR750157_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/CVDR750157_1> ;
+    dct:format "text/turtle" .
+
+<external/DMN1.3_PLACEHOLDER_2026-03-01_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_PLACEHOLDER_2026-03-01_1> ;
+    dct:format "text/turtle" .
