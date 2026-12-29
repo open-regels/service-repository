@@ -1,0 +1,135 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix cpsv:         <http://purl.org/vocab/cpsv#> .
+@prefix cv:           <http://data.europa.eu/m8g/> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+@prefix time:         <http://www.w3.org/2006/time#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+@prefix top:          <https://identifier.overheid.nl/tooi/def/thes/top/> .
+@prefix lang:         <http://publications.europa.eu/resource/authority/language/> .
+@prefix chan:         <http://data.europa.eu/snb/com-channel/> .
+@prefix locn:         <http://www.w3.org/ns/locn#> .
+@prefix foaf:         <http://xmlns.com/foaf/0.1/> .
+
+# --- This version of the description (written by the publish step).
+
+<https://cprmv.open-regels.nl/rules/PS_oorg12368_loonheffingen-pa_2026-12-29_1>
+    a cprmvp:ServiceDescription ;
+    dct:identifier "PS_oorg12368_loonheffingen-pa_2026-12-29_1" ;
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/> ;
+    dct:issued "2026-12-29"^^xsd:date .
+
+# --- The service description: plain CPSV-AP.
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/>
+    a cpsv:PublicService ;
+    dct:identifier "pa-prognose-inkomstenbelasting-2026" ;
+    dct:title "Inkomstenbelasting 2026: bijbetalen of terugkrijgen?"@nl ,
+              "Income tax 2026: pay extra or get money back?"@en ;
+    dct:description "Hebt u AOW en een pensioen of lijfrente? Dan houdt elke instantie apart loonheffing in. Deze berekening telt al uw inkomsten samen en laat zien of u over 2026 waarschijnlijk moet bijbetalen of iets terugkrijgt."@nl ,
+                    "Do you receive AOW and a pension or annuity? Then each payer withholds wage tax separately. This calculation adds up all your income and shows whether you will probably have to pay extra or get money back for 2026."@en ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg12368> ;
+    cv:thematicArea top:c_25e30d03 ,
+                    top:c_1781ce20 ;
+    dcat:keyword "loonheffingskorting"@nl ,
+                 "voorlopige aanslag"@nl ,
+                 "AOW"@nl ,
+                 "income tax forecast"@en ;
+    dct:hasPart <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/contractbeheer> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning> ;
+    cv:hasLegalResource <https://wetten.overheid.nl/BWBR0011353/2026-02-21> ,
+                        <https://wetten.overheid.nl/BWBR0002471/2026-10-08> ,
+                        <https://wetten.overheid.nl/BWBR0002221/2026-07-01> ;
+    dct:language lang:NLD ,
+                 lang:ENG ,
+                 lang:DEU .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/contractbeheer>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ContractManagementProcess ;
+    dct:identifier "pa-prognose-inkomstenbelasting-2026-contractbeheer" ;
+    dct:title "Inkomstenbelasting 2026: bijbetalen of terugkrijgen?: contractbeheer"@nl ;
+    dct:description "Vaststellen en onderhouden van de rekenregels van de prognose en de uitleg."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg12368> ;
+    cpsv:produces <https://cprmv.open-regels.nl/rules/DMN1.3_pa_prognose_2026_2026-12-19_5> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-en_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-de_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-fr_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-es_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-el_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/BIND_loonheffingen-pa_oorg12368_2026-12-29_1> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/BWBR0011353_2026-02-21_0> ,
+                   <https://cprmv.open-regels.nl/rules/BWBR0002471_2026-10-08_0> ,
+                   <https://cprmv.open-regels.nl/rules/BWBR0002221_2026-07-01_0> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ExecutionProcess ;
+    dct:identifier "pa-prognose-inkomstenbelasting-2026-uitvoering" ;
+    dct:title "Inkomstenbelasting 2026: bijbetalen of terugkrijgen?: uitvoering"@nl ;
+    dct:description "Een indicatieve prognose van de inkomstenbelasting 2026, op het eigen apparaat."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg12368> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/DMN1.3_pa_prognose_2026_2026-12-19_5> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-en_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-de_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-fr_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-es_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-el_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/BIND_loonheffingen-pa_oorg12368_2026-12-29_1> ;
+    cv:hasChannel <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pa> ,
+                  <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pra> ;
+    cv:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pa/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pa>
+    a cv:Channel ;
+    dct:identifier "pa" ;
+    dct:type chan:c_8106f76d ;
+    cprmvp:channelType cprmvp:PaChannel ;
+    dct:description "Persoonlijke Assistent voor de prognose inkomstenbelasting 2026."@nl ;
+    cprmvp:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pa/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pa/contactpunt>
+    a cv:ContactPoint ;
+    cv:contactPage <https://pa.open-regels.nl/> .
+
+<https://pa.open-regels.nl/>
+    a foaf:Document .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/uitvoering/kanaal/pra>
+    a cv:Channel ;
+    dct:identifier "pra" ;
+    dct:type chan:c_8106f76d ;
+    cprmvp:channelType cprmvp:PraChannel ;
+    dct:description "Persoonlijke Regelingen Assistent: prognose en uitleg op het eigen apparaat."@nl .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning>
+    a cpsv:PublicService ;
+    dct:type cprmvp:SupportProcess ;
+    dct:identifier "pa-prognose-inkomstenbelasting-2026-ondersteuning" ;
+    dct:title "Inkomstenbelasting 2026: bijbetalen of terugkrijgen?: ondersteuning"@nl ;
+    dct:description "Vragen over uw inkomstenbelasting en uw voorlopige aanslag."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg12368> ;
+    cv:hasChannel <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning/kanaal/telefoon> ;
+    cv:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning/kanaal/telefoon/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning/kanaal/telefoon>
+    a cv:Channel ;
+    dct:identifier "telefoon" ;
+    dct:type chan:c05134f579 ;
+    dct:description "BelastingTelefoon. Gratis."@nl ;
+    cv:ownedBy <https://identifier.overheid.nl/tooi/id/oorg/oorg12368> ;
+    cprmvp:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning/kanaal/telefoon/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/ondersteuning/kanaal/telefoon/contactpunt>
+    a cv:ContactPoint ;
+    cv:telephone "0800-0543" ;
+    cv:openingHours [ a time:TemporalEntity ; dct:description "ma–do 08:00–20:00, vr 08:00–17:00"@nl ] .

@@ -1,0 +1,288 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026/explanation.en",
+  "type": "cprmv:Explanation",
+  "explains": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026",
+  "language": "en",
+  "reviewStatus": "draft",
+  "readingTimeMinutes": 3,
+  "resultTitle": "Your healthcare allowance for 2026",
+  "summary": {
+    "output": "eligible",
+    "texts": {
+      "true": {
+        "text": "According to this calculation, your healthcare allowance for 2026 is {bedrag} a year.",
+        "fallback": "You can probably get a healthcare allowance. To work out the amount, your assessment income is needed."
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "wat",
+      "title": "What is the healthcare allowance?",
+      "body": "The healthcare allowance (zorgtoeslag) is a contribution towards the cost of your health insurance. You get it when the premium and the compulsory excess are high compared to your income. The lower your income, the more allowance you get. The Benefits Agency (Dienst Toeslagen) pays it in advance every month."
+    },
+    {
+      "id": "voorwaarden",
+      "title": "Main conditions",
+      "body": "You are 18 or older. You have Dutch health insurance, or you live abroad and are insured through a treaty (verdragsgerechtigd). If you live in the Netherlands, you are lawfully resident here. You are not in prison. Your income and your assets are not too high."
+    },
+    {
+      "id": "niet-in-berekening",
+      "title": "What this calculation leaves out",
+      "body": "This calculation is for someone without a benefits partner (toeslagpartner). Do you have one? Then your partner's income counts too and other amounts apply. The app does not look at your assets either: if they are more than €146,011 on 1 January 2026, you get no healthcare allowance. And the calculation assumes a whole year. If your situation changes during the year, the Benefits Agency looks at each month separately."
+    },
+    {
+      "id": "voorbeeld",
+      "title": "This is an example",
+      "body": "This calculation is an example and has not been checked yet. The amounts in the rules model may differ from the official amounts for 2026. Do you want to know for sure how much you will get? Then use the trial calculation on belastingdienst.nl/toeslagen."
+    }
+  ],
+  "values": {
+    "bedrag": {
+      "output": "amountYear",
+      "format": "euro"
+    },
+    "basis": {
+      "output": "jaarbedragToeslagBasis",
+      "format": "euro"
+    },
+    "standaardpremie": {
+      "output": "standaardpremie",
+      "format": "euro"
+    },
+    "woonlandfactor": {
+      "output": "woonlandfactor",
+      "format": "number"
+    },
+    "inkomenBovenDrempel": {
+      "output": "inkomenBovenDrempel",
+      "format": "euro"
+    },
+    "normpremie": {
+      "output": "normpremie",
+      "format": "euro"
+    },
+    "recht": {
+      "output": "eligible",
+      "format": "code",
+      "codes": "janee"
+    },
+    "verzekerd": {
+      "output": "statusRouteOk",
+      "format": "code",
+      "codes": "janee"
+    },
+    "leeftijd": {
+      "output": "rechtgevendeLeeftijd",
+      "format": "code",
+      "codes": "janee"
+    }
+  },
+  "codes": {
+    "janee": {
+      "true": "yes",
+      "false": "no"
+    }
+  },
+  "status": {
+    "computed": {
+      "title": "Calculated",
+      "body": "All the information needed is there. The amount is an estimate: the Benefits Agency only sets it once your income for 2026 is known."
+    },
+    "indicative": {
+      "title": "Indication",
+      "body": "The outcome is not certain."
+    },
+    "missingData": {
+      "title": "Some information is missing",
+      "body": "Answer a few questions and the app will work it out."
+    },
+    "notApplicable": {
+      "title": "Does not fit your situation",
+      "body": "According to your answers, you cannot get a healthcare allowance now. Did you turn 18 this month? Then you can from next month."
+    },
+    "error": {
+      "title": "Did not work",
+      "body": "The calculation did not work. Please try again later."
+    },
+    "rulesUnavailable": {
+      "title": "Rules not available",
+      "body": "The rules of the healthcare allowance could not be retrieved. Please try again later."
+    }
+  },
+  "scope": {},
+  "reasons": {},
+  "missing": {
+    "persoon.leeftijdsgroep": "Your age",
+    "persoon.woonland": "The country you live in",
+    "persoon.rechtmatigVerblijf": "Lawful residence in the Netherlands",
+    "zorgverzekering.soort": "Your health insurance",
+    "persoon.gedetineerd": "In prison",
+    "inkomen.toetsingsinkomen": "Your assessment income for 2026"
+  },
+  "steps": [
+    {
+      "id": "recht",
+      "title": "Can you get a healthcare allowance?",
+      "text": "The Benefits Agency checks whether you are 18 or older, whether you have Dutch health insurance or are treaty-insured, whether you are lawfully resident in the Netherlands and whether you are not in prison."
+    },
+    {
+      "id": "premie",
+      "title": "What does health insurance cost on average?",
+      "text": {
+        "text": "The standard premium is the average premium plus the average compulsory excess. For you it is {standaardpremie} a year.",
+        "fallback": "The standard premium is the average premium plus the average compulsory excess."
+      }
+    },
+    {
+      "id": "zelf",
+      "title": "What can you pay yourself?",
+      "text": {
+        "text": "Your income comes with an amount you can pay yourself: the norm premium. For you it is {normpremie} a year.",
+        "fallback": "Your income comes with an amount you can pay yourself: the norm premium. The higher your income, the higher the norm premium."
+      }
+    },
+    {
+      "id": "bedrag",
+      "title": "How much?",
+      "text": {
+        "text": "You get the difference between the standard premium and the norm premium, up to €1,483 a year. If the difference is less than €23.50, you get nothing. For you it is {bedrag} a year.",
+        "fallback": "You get the difference between the standard premium and the norm premium, up to €1,483 a year. If the difference is less than €23.50, you get nothing."
+      }
+    }
+  ],
+  "scenarios": {},
+  "actions": {},
+  "rules": {
+    "statusRouteOk": {
+      "description": "Are you insured? You have Dutch health insurance and are lawfully resident in the Netherlands. Or you live abroad and are treaty-insured, or have Dutch health insurance there.",
+      "legalBasis": "Healthcare Allowance Act (Wet op de zorgtoeslag), art. 1(1)(c); Health Insurance Act (Zorgverzekeringswet), art. 69; Awir, art. 9",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 1 Definitions",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Awir, article 9 Foreign nationals",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf4_Artikel9"
+        },
+        {
+          "title": "Health Insurance Act (article 69, treaty-insured persons)",
+          "uri": "https://wetten.overheid.nl/BWBR0018450/"
+        }
+      ],
+      "outcome": "Insured as the scheme requires: {verzekerd}"
+    },
+    "rechtgevendeLeeftijd": {
+      "description": "Are you old enough? You get a healthcare allowance from the first day of the month after the month in which you turn 18.",
+      "legalBasis": "Healthcare Allowance Act, art. 1(1)(c); Awir, art. 5",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 1 Definitions",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Awir, article 5 Change of circumstances",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf2_Artikel5"
+        }
+      ],
+      "outcome": "Old enough: {leeftijd}"
+    },
+    "inLeven": {
+      "description": "The healthcare allowance is for people who are alive. Entitlement is set for each month. The app assumes you are alive: you are using it yourself.",
+      "legalBasis": "Healthcare Allowance Act, art. 2(5)",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ]
+    },
+    "rechtOpToeslag": {
+      "description": "Are you entitled to a healthcare allowance? You are insured, old enough and not in prison. While you serve a prison sentence, your health insurance is suspended and you get no healthcare allowance.",
+      "legalBasis": "Healthcare Allowance Act, art. 1(1)(c) and art. 2; Health Insurance Act, art. 24",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 1 Definitions",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Healthcare Allowance Act, article 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ],
+      "outcome": "Entitled to a healthcare allowance: {recht}"
+    },
+    "standaardpremie": {
+      "description": "The standard premium: the average premium plus the average compulsory excess. In the rules model it is €1,987 a year. Do you live abroad and are you treaty-insured? Then this amount is multiplied by the residence factor (woonlandfactor) of your country.",
+      "legalBasis": "Healthcare Allowance Act, art. 4 and 4a",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 4",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel4"
+        },
+        {
+          "title": "Healthcare Allowance Act, article 4a",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel4a"
+        }
+      ],
+      "outcome": {
+        "text": "For you: {standaardpremie} a year (residence factor {woonlandfactor}).",
+        "fallback": "Not calculated."
+      }
+    },
+    "normpremie": {
+      "description": "The norm premium: what you can pay yourself. In the rules model it is €503.93, plus 13.67% of the part of your assessment income above the threshold income of €26,819.",
+      "legalBasis": "Healthcare Allowance Act, art. 1(1)(f) and (h), and art. 2(2) and (3); Awir, art. 8",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 1 Definitions",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Healthcare Allowance Act, article 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        },
+        {
+          "title": "Awir, article 8 Assessment income",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf3_Artikel8"
+        }
+      ],
+      "outcome": {
+        "text": "Your income above the threshold income: {inkomenBovenDrempel}. Your norm premium: {normpremie} a year.",
+        "fallback": "Not calculated: your assessment income is missing."
+      }
+    },
+    "jaarbedragToeslag": {
+      "description": "How much? The difference between the standard premium and the norm premium. At most €1,483 a year. If the difference is less than €23.50, nothing is paid (the efficiency threshold).",
+      "legalBasis": "Healthcare Allowance Act, art. 2(1); efficiency threshold under the Awir",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Healthcare Allowance Act, article 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ],
+      "outcome": {
+        "text": "Difference: {basis}. Your healthcare allowance: {bedrag} a year.",
+        "fallback": "Not calculated."
+      }
+    }
+  },
+  "inputLabels": {
+    "persoon.leeftijdsgroep": "Age",
+    "persoon.woonland": "Country of residence",
+    "persoon.rechtmatigVerblijf": "Lawful residence in the Netherlands",
+    "zorgverzekering.soort": "Type of health insurance",
+    "persoon.gedetineerd": "In detention",
+    "inkomen.toetsingsinkomen": "Assessment income 2026"
+  },
+  "parameterLabels": {}
+}

@@ -1,0 +1,306 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1" ;
+    dct:title "Uitleg prognose inkomstenbelasting 2026 (nl)"@nl ;
+    cprmv:hasMethod cprmvmethods:pra-explanation ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_pa_prognose_2026_2026-12-19_5> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,waarom> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,hoe> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,gegevens> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,geen-besluit> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,PARAMETERS_TE_BEVESTIGEN> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BURGEROPGAVE> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,LHK_ONBEKEND> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,COMPLEETHEID_NIET_BEVESTIGD> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,NIET_IN_NEDERLAND> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BELASTINGJAAR_NIET_2026> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,INKOMSTENBRON_BUITEN_SCOPE> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,AOW_NIET_HEEL_JAAR> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,UITKOMST_ONVOLLEDIG> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D14> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D06> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D07> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D09> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D10> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D11> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D12> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D15> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BELASTINGJAAR> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,PEILDATUM> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D02> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D03> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D04> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D05> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D17> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D18> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D19> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D21> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D22> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,vraag-advies-belastingdienst> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,inkomsten-toevoegen> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,controleer-loonheffingskorting> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,overweeg-voorlopige-aanslag> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,vraag-ontbrekende-gegevens-op> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,bereken-later-opnieuw> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F01> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F02> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F03> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F04> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F05> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F06> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F07> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F08> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F09> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F10> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F11> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F12> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,SAMENVOEGEN> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,TARIEVEN> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,HEFFINGSKORTINGEN> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,VOORHEFFINGEN> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,A> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,B> <https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,C> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,waarom>
+    a cprmv:Rule ;
+    cprmv:id "waarom" ;
+    cprmv:definition "Waarom kunt u moeten bijbetalen?: Krijgt u AOW en ook een pensioen of lijfrente? Dan houdt elke instantie zelf loonheffing in. Elke instantie ziet alleen haar eigen uitkering. Zij rekent met het lage tarief en vaak met de volle heffingskorting. Samen is uw inkomen hoger. Daardoor is er in het hele jaar vaak te weinig ingehouden. Dat merkt u pas als u de aanslag krijgt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,hoe>
+    a cprmv:Rule ;
+    cprmv:id "hoe" ;
+    cprmv:definition "Hoe werkt deze berekening?: We tellen al uw inkomsten over 2026 samen. Daarover berekenen we de belasting en de premies, en de heffingskortingen die bij uw inkomen horen. Daarna trekken we af wat de instanties al hebben ingehouden of nog gaan inhouden. Wat overblijft is het bedrag dat u waarschijnlijk moet bijbetalen of terugkrijgt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,gegevens>
+    a cprmv:Rule ;
+    cprmv:id "gegevens" ;
+    cprmv:definition "Welke gegevens gebruiken we?: We gebruiken alleen de gegevens in Mijn gegevens op deze telefoon. Uw gegevens gaan niet naar internet. De regels voor de berekening halen we één keer op en bewaren we op uw telefoon. Hebt u zelf iets aangevuld of veranderd? Dan noemen we de uitkomst een indicatie." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,geen-besluit>
+    a cprmv:Rule ;
+    cprmv:id "geen-besluit" ;
+    cprmv:definition "Dit is geen besluit: Deze berekening is een hulpmiddel. De Belastingdienst stelt uw belasting vast in de aanslag. Daar kan een ander bedrag uitkomen, bijvoorbeeld als uw inkomsten veranderen. De bedragen en percentages voor 2026 zijn nog niet allemaal bevestigd." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,PARAMETERS_TE_BEVESTIGEN>
+    a cprmv:Rule ;
+    cprmv:id "PARAMETERS_TE_BEVESTIGEN" ;
+    cprmv:definition "De bedragen en percentages voor 2026 moet de Belastingdienst nog bevestigen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BURGEROPGAVE>
+    a cprmv:Rule ;
+    cprmv:id "BURGEROPGAVE" ;
+    cprmv:definition "U hebt de lijfrente zelf opgegeven. Die gegevens komen niet van de uitvoerder." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,LHK_ONBEKEND>
+    a cprmv:Rule ;
+    cprmv:id "LHK_ONBEKEND" ;
+    cprmv:definition "Bij {payer} weten we niet of de loonheffingskorting aanstaat." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,COMPLEETHEID_NIET_BEVESTIGD>
+    a cprmv:Rule ;
+    cprmv:id "COMPLEETHEID_NIET_BEVESTIGD" ;
+    cprmv:definition "U hebt nog niet bevestigd dat dit al uw inkomsten zijn." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,NIET_IN_NEDERLAND>
+    a cprmv:Rule ;
+    cprmv:id "NIET_IN_NEDERLAND" ;
+    cprmv:definition "U woont volgens de Belastingdienst niet in Nederland. Dan kunnen we uw belasting hier niet berekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BELASTINGJAAR_NIET_2026>
+    a cprmv:Rule ;
+    cprmv:id "BELASTINGJAAR_NIET_2026" ;
+    cprmv:definition "Deze berekening is alleen voor het jaar 2026. Voor een ander jaar kunnen we uw belasting hier niet berekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,INKOMSTENBRON_BUITEN_SCOPE>
+    a cprmv:Rule ;
+    cprmv:id "INKOMSTENBRON_BUITEN_SCOPE" ;
+    cprmv:definition "U hebt inkomsten die deze berekening niet kent. Dan kunnen we uw belasting hier niet berekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,AOW_NIET_HEEL_JAAR>
+    a cprmv:Rule ;
+    cprmv:id "AOW_NIET_HEEL_JAAR" ;
+    cprmv:definition "U hebt niet het hele jaar 2026 de AOW-leeftijd. Voor die situatie kunnen we uw belasting hier nog niet berekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,UITKOMST_ONVOLLEDIG>
+    a cprmv:Rule ;
+    cprmv:id "UITKOMST_ONVOLLEDIG" ;
+    cprmv:definition "Met de gegevens die er nu zijn, kunnen we niet alles uitrekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D14>
+    a cprmv:Rule ;
+    cprmv:id "D14" ;
+    cprmv:definition "{payer} heeft niet doorgegeven hoeveel loonheffing is ingehouden." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D06>
+    a cprmv:Rule ;
+    cprmv:id "D06" ;
+    cprmv:definition "{payer} heeft niet doorgegeven wat voor inkomsten het zijn." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D07>
+    a cprmv:Rule ;
+    cprmv:id "D07" ;
+    cprmv:definition "{payer} heeft niet doorgegeven wanneer de uitkering begon." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D09>
+    a cprmv:Rule ;
+    cprmv:id "D09" ;
+    cprmv:definition "{payer} heeft niet doorgegeven wie de loonheffing inhoudt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D10>
+    a cprmv:Rule ;
+    cprmv:id "D10" ;
+    cprmv:definition "{payer} heeft niet doorgegeven of de loonheffingskorting wordt toegepast." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D11>
+    a cprmv:Rule ;
+    cprmv:id "D11" ;
+    cprmv:definition "{payer} heeft niet doorgegeven hoeveel u al hebt ontvangen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D12>
+    a cprmv:Rule ;
+    cprmv:id "D12" ;
+    cprmv:definition "{payer} heeft niet doorgegeven hoeveel u dit jaar nog krijgt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D15>
+    a cprmv:Rule ;
+    cprmv:id "D15" ;
+    cprmv:definition "{payer} heeft niet doorgegeven hoeveel bijdrage Zvw is ingehouden." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,BELASTINGJAAR>
+    a cprmv:Rule ;
+    cprmv:id "BELASTINGJAAR" ;
+    cprmv:definition "We weten niet over welk jaar we moeten rekenen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,PEILDATUM>
+    a cprmv:Rule ;
+    cprmv:id "PEILDATUM" ;
+    cprmv:definition "We weten niet tot welke datum de gegevens gaan." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D02>
+    a cprmv:Rule ;
+    cprmv:id "D02" ;
+    cprmv:definition "Uw geboortedatum ontbreekt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D03>
+    a cprmv:Rule ;
+    cprmv:id "D03" ;
+    cprmv:definition "We weten niet in welk land u woont voor de belasting." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D04>
+    a cprmv:Rule ;
+    cprmv:id "D04" ;
+    cprmv:definition "We weten niet sinds wanneer u AOW krijgt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D05>
+    a cprmv:Rule ;
+    cprmv:id "D05" ;
+    cprmv:definition "We hebben geen inkomsten van u gevonden." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D17>
+    a cprmv:Rule ;
+    cprmv:id "D17" ;
+    cprmv:definition "Uw inkomen uit box 2 ontbreekt. We hebben het niet meegeteld." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D18>
+    a cprmv:Rule ;
+    cprmv:id "D18" ;
+    cprmv:definition "Uw inkomen uit sparen en beleggen (box 3) ontbreekt. We hebben het niet meegeteld." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D19>
+    a cprmv:Rule ;
+    cprmv:id "D19" ;
+    cprmv:definition "Uw aftrekposten ontbreken. We hebben ze niet meegeteld." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D21>
+    a cprmv:Rule ;
+    cprmv:id "D21" ;
+    cprmv:definition "We weten niet of u AOW krijgt als alleenstaande. De alleenstaandeouderenkorting hebben we niet meegeteld." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,D22>
+    a cprmv:Rule ;
+    cprmv:id "D22" ;
+    cprmv:definition "We weten niet of u al een voorlopige aanslag betaalt. Die hebben we niet meegeteld." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,vraag-advies-belastingdienst>
+    a cprmv:Rule ;
+    cprmv:id "vraag-advies-belastingdienst" ;
+    cprmv:definition "Uw situatie past niet in deze berekening. De Belastingdienst kan u vertellen wat voor u geldt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,inkomsten-toevoegen>
+    a cprmv:Rule ;
+    cprmv:id "inkomsten-toevoegen" ;
+    cprmv:definition "Een lijfrente van een bank of verzekeraar staat niet in de gegevens die wij kunnen ophalen. Vul hem zelf aan. Dan klopt de berekening beter." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,controleer-loonheffingskorting>
+    a cprmv:Rule ;
+    cprmv:id "controleer-loonheffingskorting" ;
+    cprmv:definition "Controleer uw loonheffingskorting" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,overweeg-voorlopige-aanslag>
+    a cprmv:Rule ;
+    cprmv:id "overweeg-voorlopige-aanslag" ;
+    cprmv:definition "Bekijk bij de Belastingdienst of aanvragen of aanpassen passend is. Dan betaalt u in termijnen in plaats van in één keer." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,vraag-ontbrekende-gegevens-op>
+    a cprmv:Rule ;
+    cprmv:id "vraag-ontbrekende-gegevens-op" ;
+    cprmv:definition "Vraag de ontbrekende gegevens op" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,bereken-later-opnieuw>
+    a cprmv:Rule ;
+    cprmv:id "bereken-later-opnieuw" ;
+    cprmv:definition "Nieuwe brongegevens kunnen uw prognose veranderen. Kom terug als u een nieuwe uitkeringsspecificatie krijgt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F01>
+    a cprmv:Rule ;
+    cprmv:id "F01" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F02>
+    a cprmv:Rule ;
+    cprmv:id "F02" ;
+    cprmv:definition "De eerste schijf loopt tot {eersteSchijfGrens}." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F03>
+    a cprmv:Rule ;
+    cprmv:id "F03" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F04>
+    a cprmv:Rule ;
+    cprmv:id "F04" ;
+    cprmv:definition "Verzamelinkomen {verzamelinkomen}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F05>
+    a cprmv:Rule ;
+    cprmv:id "F05" ;
+    cprmv:definition "Belasting en premies {belastingEnPremies}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F06>
+    a cprmv:Rule ;
+    cprmv:id "F06" ;
+    cprmv:definition "Algemene heffingskorting {ahk}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F07>
+    a cprmv:Rule ;
+    cprmv:id "F07" ;
+    cprmv:definition "Ouderenkorting {ok}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F08>
+    a cprmv:Rule ;
+    cprmv:id "F08" ;
+    cprmv:definition "Alleenstaandeouderenkorting {aok}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F09>
+    a cprmv:Rule ;
+    cprmv:id "F09" ;
+    cprmv:definition "Loonheffing {ingehoudenLh} en bijdrage Zvw {ingehoudenZvw}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F10>
+    a cprmv:Rule ;
+    cprmv:id "F10" ;
+    cprmv:definition "{saldoSoortA} {saldoA}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F11>
+    a cprmv:Rule ;
+    cprmv:id "F11" ;
+    cprmv:definition "De loonheffingskorting staat bij {aantalJa} instanties aan." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,F12>
+    a cprmv:Rule ;
+    cprmv:id "F12" ;
+    cprmv:definition "{status}" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,SAMENVOEGEN>
+    a cprmv:Rule ;
+    cprmv:id "SAMENVOEGEN" ;
+    cprmv:definition "Alle inkomsten samen" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,TARIEVEN>
+    a cprmv:Rule ;
+    cprmv:id "TARIEVEN" ;
+    cprmv:definition "Twee tarieven" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,HEFFINGSKORTINGEN>
+    a cprmv:Rule ;
+    cprmv:id "HEFFINGSKORTINGEN" ;
+    cprmv:definition "Minder korting bij een hoger inkomen" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,VOORHEFFINGEN>
+    a cprmv:Rule ;
+    cprmv:id "VOORHEFFINGEN" ;
+    cprmv:definition "Wat al is ingehouden" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,A>
+    a cprmv:Rule ;
+    cprmv:id "A" ;
+    cprmv:definition "Huidige situatie" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,B>
+    a cprmv:Rule ;
+    cprmv:id "B" ;
+    cprmv:definition "Korting bij één instantie" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_loonheffingen-pa-nl_oorg12368_2026-12-29_1,C>
+    a cprmv:Rule ;
+    cprmv:id "C" ;
+    cprmv:definition "Voorlopige aanslag" .
+
+cprmvmethods:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en ,
+             "pra-explanation"@nl .

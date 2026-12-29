@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_dakisolatie-en_oorg10117_2026-12-29_1" ;
+    dct:title "Vragen dakisolatie (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wie-kan-subsidie-krijgen> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoe-is-dit-advies-berekend> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoe-groot-moet-mijn-dak-zijn> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wat-is-de-r-waarde> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoeveel-subsidie> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,waarom-dit-advies> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,combineren-met-andere-maatregel> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wanneer-aanvragen> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,welk-bewijs> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,zelf-isoleren> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wat-bespaar-ik> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,verplicht-aannemer> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wie-kan-subsidie-krijgen>
+    a cprmv:Rule ;
+    cprmv:id "wie-kan-subsidie-krijgen" ;
+    cprmv:definition "You can get a subsidy if you own the home and live in it yourself. The home was built before 2019, or the permit was applied for before 1 July 2018. Do you rent? Then you cannot get this subsidy. Ask your landlord whether they will insulate the roof." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoe-is-dit-advies-berekend>
+    a cprmv:Rule ;
+    cprmv:id "hoe-is-dit-advies-berekend" ;
+    cprmv:definition "The advice was calculated from the details of your roof and the insulation it has now. The calculation rules are fixed. With the advice you can see which prices and assumptions the calculation uses. It is an indication: a contractor can tell you the real costs." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoe-groot-moet-mijn-dak-zijn>
+    a cprmv:Rule ;
+    cprmv:id "hoe-groot-moet-mijn-dak-zijn" ;
+    cprmv:definition "You insulate at least 20 m² of your roof. If it is less, you get no subsidy. You get a subsidy for at most 200 m². If you insulate more, you get no subsidy for the part above 200 m²." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wat-is-de-r-waarde>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-de-r-waarde" ;
+    cprmv:definition "The R value shows how well your roof keeps the heat in. The higher, the better. For the subsidy, the insulation you add has an R value (Rd value) of at least 3.5. That is about 12 cm of ordinary insulation. Is your home a listed monument? Then 2.5 is enough." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,hoeveel-subsidie>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-subsidie" ;
+    cprmv:definition "You get €16.25 per m² of roof, for at most 200 m². So that is at most €3,250. You never get more than the work costs. The amount in the advice is an indication. RVO decides how much you get." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,waarom-dit-advies>
+    a cprmv:Rule ;
+    cprmv:id "waarom-dit-advies" ;
+    cprmv:definition "We show the cheapest option that gets you a subsidy. Do you want thicker insulation? That is allowed. It costs more, but you also save more on gas. The subsidy per m² stays the same." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,combineren-met-andere-maatregel>
+    a cprmv:Rule ;
+    cprmv:id "combineren-met-andere-maatregel" ;
+    cprmv:definition "Yes. Will you have another measure carried out within 24 months, such as wall insulation, floor insulation, HR++ glazing or a heat pump? Then you get twice as much subsidy per m². Do you choose biobased insulation material? Then you get €5 per m² extra. This advice does not include that yet." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wanneer-aanvragen>
+    a cprmv:Rule ;
+    cprmv:id "wanneer-aanvragen" ;
+    cprmv:definition "First you have the roof insulated. Then you apply to RVO for the subsidy, within 24 months after the insulation was fitted. You cannot apply in advance. The money for 2026 has run out. From 5 January 2027 you can apply again." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,welk-bewijs>
+    a cprmv:Rule ;
+    cprmv:id "welk-bewijs" ;
+    cprmv:definition "You need an invoice and proof that you have paid. The invoice shows the date, the number of m², the thickness, the insulation value and the type of insulation. Also ask the contractor to put the reporting code (meldcode) of the material on the invoice. You send a photo that shows the work and your house." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,zelf-isoleren>
+    a cprmv:Rule ;
+    cprmv:id "zelf-isoleren" ;
+    cprmv:definition "Yes, but then you get no subsidy. For the subsidy, a construction company fits the insulation." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,wat-bespaar-ik>
+    a cprmv:Rule ;
+    cprmv:id "wat-bespaar-ik" ;
+    cprmv:definition "That depends on how well your roof is insulated now and how large it is. In the advice you can see roughly how much you save on gas each year, and after how many years you have earned back the costs. The calculation assumes a gas price of €1.40 per m³." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1,verplicht-aannemer>
+    a cprmv:Rule ;
+    cprmv:id "verplicht-aannemer" ;
+    cprmv:definition "No. The advice is for information only. You decide yourself whether and with which contractor you go ahead." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

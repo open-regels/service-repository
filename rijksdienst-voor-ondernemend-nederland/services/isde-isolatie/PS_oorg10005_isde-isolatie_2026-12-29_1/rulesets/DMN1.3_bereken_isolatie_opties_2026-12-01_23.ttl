@@ -1,0 +1,91 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23>
+    a cprmv:RuleSet ;
+    cprmv:id "DMN1.3_bereken_isolatie_opties_2026-12-01_23" ;
+    dct:title "DMN 1.3 DMN1.3_bereken_isolatie_opties" ;
+    cprmv:hasMethod cprmvmethods:dmn13 ;
+    cprmv:validFrom "2026-01-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,bereken_isolatie_opties> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_huidigeRWaarde> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_dakOppervlakte> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_lambdaWmk> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_materiaalCostPerM3> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_installCostPerM2Per100mm> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_doelRWaarde> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieperm2> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieminrd> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieminm2> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidiemaxm2> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Graaddagen> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Kwhperm3gas> <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Gasprijsperm3> ) .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,bereken_isolatie_opties>
+    a cprmv:Rule ;
+    cprmv:id "bereken_isolatie_opties" ;
+    cprmv:definition "huidige_r_waarde dak_oppervlakte_m2 doel_r_waarde >= 0 > 0 3.0 doel_r_waarde - huidige_r_waarde decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 1000, 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3, 0) decimal(dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0 decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0) decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) if decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) > 0 then decimal((decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0)) / decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0), 1) else null if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then Dit is de goedkoopste keuze waarmee u subsidie kunt krijgen. else (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 >= 0 > 0 4.0 doel_r_waarde - huidige_r_waarde decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 1000, 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3, 0) decimal(dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0 decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0) decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) if decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) > 0 then decimal((decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0)) / decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0), 1) else null if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (3.0 - huidige_r_waarde) < subsidie_min_rd then Dit is de goedkoopste keuze waarmee u subsidie kunt krijgen. else (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (3.0 - huidige_r_waarde) < subsidie_min_rd >= 0 > 0 6.0 doel_r_waarde - huidige_r_waarde decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 1000, 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3, 0) decimal(dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0 decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0) decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) if decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) > 0 then decimal((decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0)) / decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0), 1) else null if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (4.0 - huidige_r_waarde) < subsidie_min_rd then Dit is de goedkoopste keuze waarmee u subsidie kunt krijgen. else (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (4.0 - huidige_r_waarde) < subsidie_min_rd >= 0 > 0 8.0 doel_r_waarde - huidige_r_waarde decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 1000, 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3, 0) decimal(dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0 decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0) decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) if decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0) > 0 then decimal((decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0) - (if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 then decimal(min(min(dak_oppervlakte_m2, subsidie_max_m2) * subsidie_per_m2, decimal((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * dak_oppervlakte_m2 * materiaal_cost_per_m3 + dak_oppervlakte_m2 * install_cost_per_m2_per_100mm * ((doel_r_waarde - huidige_r_waarde) * lambda_w_mk * 10), 0)), 0) else 0)) / decimal(dak_oppervlakte_m2 * (1 / huidige_r_waarde - 1 / doel_r_waarde) * graaddagen * 24 / 1000 / kwh_per_m3_gas * gasprijs_per_m3, 0), 1) else null if (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (6.0 - huidige_r_waarde) < subsidie_min_rd then Dit is de goedkoopste keuze waarmee u subsidie kunt krijgen. else (doel_r_waarde - huidige_r_waarde) >= subsidie_min_rd and dak_oppervlakte_m2 >= subsidie_min_m2 and (6.0 - huidige_r_waarde) < subsidie_min_rd" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_huidigeRWaarde>
+    a cprmv:Rule ;
+    cprmv:id "InputData_huidigeRWaarde" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_dakOppervlakte>
+    a cprmv:Rule ;
+    cprmv:id "InputData_dakOppervlakte" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_lambdaWmk>
+    a cprmv:Rule ;
+    cprmv:id "InputData_lambdaWmk" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_materiaalCostPerM3>
+    a cprmv:Rule ;
+    cprmv:id "InputData_materiaalCostPerM3" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_installCostPerM2Per100mm>
+    a cprmv:Rule ;
+    cprmv:id "InputData_installCostPerM2Per100mm" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_doelRWaarde>
+    a cprmv:Rule ;
+    cprmv:id "InputData_doelRWaarde" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieperm2>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Subsidieperm2" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieminrd>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Subsidieminrd" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidieminm2>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Subsidieminm2" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Subsidiemaxm2>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Subsidiemaxm2" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Graaddagen>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Graaddagen" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Kwhperm3gas>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Kwhperm3gas" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23,InputData_Gasprijsperm3>
+    a cprmv:Rule ;
+    cprmv:id "InputData_Gasprijsperm3" ;
+    cprmv:definition "" .
+
+cprmvmethods:dmn13
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:FormalisationMethod ,
+                     cprmv:PublicationMethod ;
+    cprmv:id "DMN 1.3"@en ,
+             "DMN 1.3"@nl .

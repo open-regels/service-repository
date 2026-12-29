@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_loonheffingen-pa-en_oorg12368_2026-12-29_1" ;
+    dct:title "Vragen prognose inkomstenbelasting 2026 (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_pa_prognose_2026_2026-12-19_5> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,voor-wie> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,waarom-bijbetalen> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,wat-rekent-de-app-uit> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,welke-gegevens> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,lijfrente-toevoegen> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,wat-is-een-indicatie> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,gegevens-ontbreken> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,loonheffingskorting> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,voorlopige-aanslag> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,geen-besluit> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,niet-berekenbaar> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,contact> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,voor-wie>
+    a cprmv:Rule ;
+    cprmv:id "voor-wie" ;
+    cprmv:definition "For people who are of AOW (state pension) age for the whole of 2026 and live in the Netherlands. You receive AOW and also a pension or an annuity. Do you still work as well? Then your wages count too. The calculation is only for the year 2026." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,waarom-bijbetalen>
+    a cprmv:Rule ;
+    cprmv:id "waarom-bijbetalen" ;
+    cprmv:definition "Each organisation that pays you deducts payroll tax itself. Each organisation only sees its own payment. It uses the low rate and often the full tax credit. But together, your income is higher. As a result, too little tax is often deducted over the whole year. You only notice this when you receive your tax assessment." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,wat-rekent-de-app-uit>
+    a cprmv:Rule ;
+    cprmv:id "wat-rekent-de-app-uit" ;
+    cprmv:definition "We add up all your income for 2026. On that total, we calculate the tax and the contributions, the health insurance contribution (Zvw) and the tax credits that match your income. Then we subtract what the organisations have already deducted or will still deduct. Are you already paying a voorlopige aanslag (provisional assessment)? Then we subtract that too. What remains is the amount you will probably have to pay extra or get back." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,welke-gegevens>
+    a cprmv:Rule ;
+    cprmv:id "welke-gegevens" ;
+    cprmv:definition "Only the data in My data on this phone. For example your date of birth, since when you have received AOW, your payments and what has already been deducted from them. Your data is not sent over the internet. We download the rules for the calculation once and store them on your phone." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,lijfrente-toevoegen>
+    a cprmv:Rule ;
+    cprmv:id "lijfrente-toevoegen" ;
+    cprmv:definition "An annuity from a bank or insurer is not in the data that we can retrieve. Add it yourself under Add income. Then the calculation will be more accurate. Because you entered the data yourself, we then call the result an indication." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,wat-is-een-indicatie>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-een-indicatie" ;
+    cprmv:definition "We have a result, but it is not certain. There can be several reasons for this. Not all amounts and percentages for 2026 have been confirmed yet. You added something yourself. For one organisation, we do not know whether the loonheffingskorting (payroll tax credit) is switched on. You have not yet confirmed that this is all your income. Or something is missing that we did not count, such as income from savings and investments. The result shows which reason applies to you." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,gegevens-ontbreken>
+    a cprmv:Rule ;
+    cprmv:id "gegevens-ontbreken" ;
+    cprmv:definition "The result shows which data is missing and from which organisation. Ask that organisation for a payment specification (uitkeringsspecificatie). It shows the data that is missing now. Then calculate again." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,loonheffingskorting>
+    a cprmv:Rule ;
+    cprmv:id "loonheffingskorting" ;
+    cprmv:definition "With the loonheffingskorting (payroll tax credit), an organisation deducts less payroll tax. You only get the tax credit once. If it is switched on at more than one organisation, too little is deducted. The app shows what happens if the tax credit is switched on at only one organisation. Then more is deducted each month and you have less to pay extra at the tax assessment. Ask the other organisations to switch the tax credit off." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,voorlopige-aanslag>
+    a cprmv:Rule ;
+    cprmv:id "voorlopige-aanslag" ;
+    cprmv:definition "With a voorlopige aanslag (provisional assessment), you already pay what you will probably have to pay extra during this year, in instalments. Then you do not have to pay everything at once later. If the calculation shows that you have to pay extra, the app shows how many instalments there are and about how much each instalment is. Check with the Belastingdienst (Dutch Tax Administration) whether applying for one or changing it suits you." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,geen-besluit>
+    a cprmv:Rule ;
+    cprmv:id "geen-besluit" ;
+    cprmv:definition "No. This calculation is a tool to help you, not a decision. The Belastingdienst (Dutch Tax Administration) sets your tax in the tax assessment. The amount may be different, for example if your income still changes. Not all amounts and percentages for 2026 have been confirmed yet. Do you receive a new payment specification? Then calculate again." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,niet-berekenbaar>
+    a cprmv:Rule ;
+    cprmv:id "niet-berekenbaar" ;
+    cprmv:definition "There can be several reasons. According to the Belastingdienst, you do not live in the Netherlands. You have income that this calculation does not know. Or you are not of AOW age for the whole of 2026. For those situations, we cannot calculate your tax here. It may also be that data is missing. The result shows the reason. Does your situation not fit? Ask the Belastingdienst for advice." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-en_oorg12368_2026-12-29_1,contact>
+    a cprmv:Rule ;
+    cprmv:id "contact" ;
+    cprmv:definition "To the BelastingTelefoon (tax information line): 0800-0543, free of charge. Monday to Thursday from 08:00 to 20:00, Friday from 08:00 to 17:00. From abroad, call +31 555 385 385." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

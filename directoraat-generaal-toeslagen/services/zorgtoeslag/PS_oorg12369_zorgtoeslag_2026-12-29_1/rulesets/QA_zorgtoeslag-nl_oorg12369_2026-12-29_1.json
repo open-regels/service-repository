@@ -1,0 +1,112 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026/qa.nl",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026",
+  "language": "nl",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "wie-kan-zorgtoeslag-krijgen",
+      "question": "Wie kan zorgtoeslag krijgen?",
+      "answer": "U kunt zorgtoeslag krijgen als u 18 jaar of ouder bent en een Nederlandse zorgverzekering hebt. Woont u in Nederland, dan moet u hier rechtmatig verblijven. Woont u in het buitenland, dan kan het ook als u verdragsgerechtigd bent. U zit niet in de gevangenis. En uw inkomen en vermogen zijn niet te hoog.",
+      "basedOn": [
+        "rechtOpToeslag",
+        "statusRouteOk",
+        "rechtgevendeLeeftijd",
+        "gedetineerd"
+      ]
+    },
+    {
+      "id": "vanaf-wanneer-18",
+      "question": "Ik word 18. Vanaf wanneer krijg ik zorgtoeslag?",
+      "answer": "Vanaf de eerste dag van de maand nadat u 18 bent geworden. Wordt u bijvoorbeeld op 10 maart 18? Dan kunt u zorgtoeslag krijgen vanaf 1 april. Vanaf uw 18e betaalt u ook zelf premie voor uw zorgverzekering.",
+      "basedOn": [
+        "rechtgevendeLeeftijd",
+        "meerderjarigDezeMaand"
+      ]
+    },
+    {
+      "id": "hoeveel-inkomen",
+      "question": "Hoe hoog mag mijn inkomen zijn?",
+      "answer": "Het gaat om uw toetsingsinkomen: ongeveer uw bruto jaarinkomen. In het rekenmodel van deze app krijgt u zonder toeslagpartner het meest, € 1.483 per jaar, tot een inkomen van € 26.819. Daarboven wordt het minder. Vanaf ongeveer € 37.500 krijgt u niets meer. Let op: dit zijn de bedragen in het rekenmodel. Volgens belastingdienst.nl is de grens voor 2026 € 40.857 zonder toeslagpartner en € 51.142 met toeslagpartner.",
+      "basedOn": [
+        "toetsingsinkomen",
+        "inkomenBovenDrempel",
+        "normpremie",
+        "jaarbedragToeslag"
+      ]
+    },
+    {
+      "id": "wat-is-toetsingsinkomen",
+      "question": "Wat is mijn toetsingsinkomen?",
+      "answer": "Uw toetsingsinkomen is meestal uw verzamelinkomen uit de aangifte inkomstenbelasting. Hebt u geen aangifte gedaan, dan is het ongeveer uw bruto loon of uitkering per jaar. Vakantiegeld telt mee, studiefinanciering niet. Voor 2026 weet u het precies pas na afloop van het jaar. Vul daarom een zo goed mogelijke schatting in.",
+      "basedOn": [
+        "toetsingsinkomen"
+      ]
+    },
+    {
+      "id": "vermogen",
+      "question": "Telt mijn spaargeld mee?",
+      "answer": "Ja. Hebt u op 1 januari 2026 meer dan € 146.011 vermogen, dan krijgt u geen zorgtoeslag. Met een toeslagpartner is de grens € 184.633 samen. Deze app kijkt niet naar uw vermogen. Hebt u meer dan deze bedragen, dan klopt de uitkomst van de app dus niet voor u."
+    },
+    {
+      "id": "toeslagpartner",
+      "question": "Ik heb een partner. Kan ik deze berekening gebruiken?",
+      "answer": "Niet goed. De app rekent alleen voor iemand zonder toeslagpartner. Met een toeslagpartner telt uw inkomen samen, en is ook de standaardpremie twee keer zo hoog. U vraagt dan samen één zorgtoeslag aan. Wie uw toeslagpartner is, staat in de regels van de Awir: bijvoorbeeld uw echtgenoot, geregistreerd partner, of iemand met wie u samenwoont en een kind hebt. Doe voor uw situatie de proefberekening op belastingdienst.nl/toeslagen."
+    },
+    {
+      "id": "hoeveel-krijg-ik",
+      "question": "Hoeveel zorgtoeslag krijg ik?",
+      "answer": "Dat hangt af van uw inkomen. Dienst Toeslagen neemt de gemiddelde kosten van een zorgverzekering, de standaardpremie. Daar gaat een bedrag af dat u zelf kunt betalen, de normpremie. Hoe hoger uw inkomen, hoe hoger de normpremie. Het verschil is uw zorgtoeslag, ten hoogste € 1.483 per jaar in het rekenmodel. Is het verschil kleiner dan € 23,50, dan krijgt u niets. U krijgt het per maand: ongeveer een twaalfde van het jaarbedrag.",
+      "basedOn": [
+        "standaardpremie",
+        "normpremie",
+        "jaarbedragToeslag",
+        "zorgtoeslag_resultaat"
+      ]
+    },
+    {
+      "id": "buitenland",
+      "question": "Ik woon in het buitenland. Kan ik zorgtoeslag krijgen?",
+      "answer": "Soms. Werkt u bijvoorbeeld in Nederland, of krijgt u een Nederlands pensioen, en bent u daardoor via een verdrag verzekerd? Dan kunt u zorgtoeslag krijgen. De standaardpremie wordt dan vermenigvuldigd met de woonlandfactor van uw land. Die factor hangt af van wat zorg in dat land kost. In een land met goedkopere zorg krijgt u dus minder.",
+      "basedOn": [
+        "statusRouteOk",
+        "woonlandfactor",
+        "woonlandfactorBuitenland",
+        "standaardpremie"
+      ]
+    },
+    {
+      "id": "aanvragen",
+      "question": "Hoe vraag ik zorgtoeslag aan?",
+      "answer": "U vraagt zorgtoeslag aan bij Dienst Toeslagen, via Mijn toeslagen op belastingdienst.nl. U logt in met DigiD. Over 2026 kunt u aanvragen tot en met 31 december 2027. Vraagt u later in het jaar aan, dan krijgt u het bedrag over de maanden die al voorbij zijn in één keer. Deze app vraagt de zorgtoeslag niet voor u aan."
+    },
+    {
+      "id": "wijzigingen-doorgeven",
+      "question": "Mijn situatie verandert. Wat moet ik doen?",
+      "answer": "Geef het binnen 4 weken door via Mijn toeslagen. Bijvoorbeeld als uw inkomen hoger of lager wordt, als u gaat samenwonen of uit elkaar gaat, of als u verhuist naar het buitenland. Dienst Toeslagen past dan uw voorschot aan. Zo voorkomt u dat u later veel moet terugbetalen.",
+      "basedOn": [
+        "toetsingsinkomen"
+      ]
+    },
+    {
+      "id": "terugbetalen",
+      "question": "Moet ik zorgtoeslag terugbetalen?",
+      "answer": "Misschien. U krijgt elke maand een voorschot. Als uw inkomen over 2026 bekend is, rekent Dienst Toeslagen uw zorgtoeslag definitief uit. Was uw inkomen hoger dan u had opgegeven, dan hebt u te veel gekregen en moet u dat terugbetalen. Was het lager, dan krijgt u geld bij. Kunt u niet in één keer terugbetalen? Dan kunt u een betalingsregeling vragen.",
+      "basedOn": [
+        "toetsingsinkomen",
+        "jaarbedragToeslag"
+      ]
+    },
+    {
+      "id": "gevangenis",
+      "question": "Krijg ik zorgtoeslag als ik in de gevangenis zit?",
+      "answer": "Nee. Zit u een straf uit in een gevangenis, dan is uw zorgverzekering geschorst. U betaalt dan geen premie en krijgt geen zorgtoeslag. Geef dit door via Mijn toeslagen. Na uw vrijlating kunt u weer zorgtoeslag krijgen.",
+      "basedOn": [
+        "gedetineerd",
+        "rechtOpToeslag"
+      ]
+    }
+  ]
+}

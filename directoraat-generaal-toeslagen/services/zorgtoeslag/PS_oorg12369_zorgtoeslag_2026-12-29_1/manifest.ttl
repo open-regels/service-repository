@@ -1,0 +1,73 @@
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+
+<>
+    a dcat:Dataset ;
+    dct:title "Service model package: Zorgtoeslag 2026"@nl ;
+    dct:subject <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-toeslagen/zorgtoeslag/> ;
+    dct:hasPart <service-description.ttl> ,
+                <catalog.ttl> ,
+                <organisation.ttl> ,
+                <rulesets/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20.ttl> ,
+                <rulesets/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20.dmn> ,
+                <rulesets/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1.json> ,
+                <rulesets/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1.json> ,
+                <rulesets/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1.ttl> ,
+                <rulesets/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1.json> ,
+                <rulesets/QA_zorgtoeslag-en_oorg12369_2026-12-29_1.ttl> ,
+                <rulesets/QA_zorgtoeslag-en_oorg12369_2026-12-29_1.json> ,
+                <rulesets/BIND_zorgtoeslag_oorg12369_2026-12-29_1.ttl> ,
+                <rulesets/BIND_zorgtoeslag_oorg12369_2026-12-29_1.json> ;
+    dct:references <https://cprmv.open-regels.nl/rules/BWBR0018451_2026-01-01_0> ,
+                   <https://cprmv.open-regels.nl/rules/BWBR0018472_2026-10-01_0> ,
+                   <https://cprmv.open-regels.nl/rules/BWBR0018450_2026-01-01_0> .
+
+<rulesets/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20> ;
+    dct:format "text/turtle" .
+
+<rulesets/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20.dmn>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20> ;
+    dct:format "application/xml" .
+
+<rulesets/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-nl_oorg12369_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_zorgtoeslag-en_oorg12369_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_zorgtoeslag-en_oorg12369_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/BIND_zorgtoeslag_oorg12369_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_zorgtoeslag_oorg12369_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/BIND_zorgtoeslag_oorg12369_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_zorgtoeslag_oorg12369_2026-12-29_1> ;
+    dct:format "application/json" .

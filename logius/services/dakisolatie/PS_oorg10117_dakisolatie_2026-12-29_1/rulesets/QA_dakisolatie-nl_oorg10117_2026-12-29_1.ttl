@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_dakisolatie-nl_oorg10117_2026-12-29_1" ;
+    dct:title "Vragen dakisolatie (nl)"@nl ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wie-kan-subsidie-krijgen> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoe-is-dit-advies-berekend> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoe-groot-moet-mijn-dak-zijn> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wat-is-de-r-waarde> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoeveel-subsidie> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,waarom-dit-advies> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,combineren-met-andere-maatregel> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wanneer-aanvragen> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,welk-bewijs> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,zelf-isoleren> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wat-bespaar-ik> <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,verplicht-aannemer> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wie-kan-subsidie-krijgen>
+    a cprmv:Rule ;
+    cprmv:id "wie-kan-subsidie-krijgen" ;
+    cprmv:definition "U kunt subsidie krijgen als u eigenaar bent van de woning en er zelf woont. De woning is gebouwd vóór 2019, of de vergunning is aangevraagd vóór 1 juli 2018. Huurt u? Dan kunt u deze subsidie niet krijgen. Vraag de verhuurder of die het dak wil isoleren." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoe-is-dit-advies-berekend>
+    a cprmv:Rule ;
+    cprmv:id "hoe-is-dit-advies-berekend" ;
+    cprmv:definition "Het advies is berekend met de gegevens over uw dak en de isolatie die er nu is. De rekenregels staan vast. Bij het advies ziet u van welke prijzen en aannames de berekening uitgaat. Het is een indicatie: de echte kosten hoort u van een aannemer." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoe-groot-moet-mijn-dak-zijn>
+    a cprmv:Rule ;
+    cprmv:id "hoe-groot-moet-mijn-dak-zijn" ;
+    cprmv:definition "U isoleert minstens 20 m² van uw dak. Is het minder, dan krijgt u geen subsidie. U krijgt subsidie voor maximaal 200 m². Isoleert u meer, dan krijgt u voor het deel boven 200 m² geen subsidie." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wat-is-de-r-waarde>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-de-r-waarde" ;
+    cprmv:definition "De R-waarde laat zien hoe goed uw dak warmte vasthoudt. Hoe hoger, hoe beter. Voor subsidie heeft de isolatie die erbij komt een R-waarde (Rd-waarde) van minstens 3,5. Dat is ongeveer 12 cm gewone isolatie. Is uw woning een monument? Dan is 2,5 genoeg." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,hoeveel-subsidie>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-subsidie" ;
+    cprmv:definition "U krijgt € 16,25 per m² dak, voor maximaal 200 m². Dat is dus maximaal € 3.250. U krijgt nooit meer dan het werk kost. Het bedrag in het advies is een indicatie. RVO beslist hoeveel u krijgt." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,waarom-dit-advies>
+    a cprmv:Rule ;
+    cprmv:id "waarom-dit-advies" ;
+    cprmv:definition "Wij laten de goedkoopste keuze zien waarmee u subsidie kunt krijgen. Wilt u dikker isoleren? Dat mag. Dan kost het meer, maar u bespaart ook meer op gas. De subsidie per m² blijft hetzelfde." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,combineren-met-andere-maatregel>
+    a cprmv:Rule ;
+    cprmv:id "combineren-met-andere-maatregel" ;
+    cprmv:definition "Ja. Laat u binnen 24 maanden nog een maatregel uitvoeren, zoals gevelisolatie, vloerisolatie, HR++ glas of een warmtepomp? Dan krijgt u twee keer zoveel subsidie per m². Kiest u biobased isolatiemateriaal? Dan krijgt u € 5 per m² extra. Dit advies rekent daar nog niet mee." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wanneer-aanvragen>
+    a cprmv:Rule ;
+    cprmv:id "wanneer-aanvragen" ;
+    cprmv:definition "Eerst laat u het dak isoleren. Daarna vraagt u de subsidie aan bij RVO, binnen 24 maanden nadat de isolatie is aangebracht. Vooraf aanvragen kan niet. Het geld voor 2026 is op. Vanaf 5 januari 2027 kunt u weer aanvragen." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,welk-bewijs>
+    a cprmv:Rule ;
+    cprmv:id "welk-bewijs" ;
+    cprmv:definition "U hebt een factuur nodig en een bewijs dat u hebt betaald. Op de factuur staan de datum, het aantal m², de dikte, de isolatiewaarde en de soort isolatie. Vraag de aannemer ook om de meldcode van het materiaal op de factuur te zetten. U stuurt een foto mee waarop het werk en uw huis te zien zijn." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,zelf-isoleren>
+    a cprmv:Rule ;
+    cprmv:id "zelf-isoleren" ;
+    cprmv:definition "Ja, maar dan krijgt u geen subsidie. Voor subsidie brengt een bouwbedrijf de isolatie aan." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,wat-bespaar-ik>
+    a cprmv:Rule ;
+    cprmv:id "wat-bespaar-ik" ;
+    cprmv:definition "Dat hangt af van hoe goed uw dak nu is geïsoleerd en hoe groot het is. In het advies ziet u hoeveel u ongeveer per jaar bespaart op gas, en na hoeveel jaar u de kosten hebt terugverdiend. De berekening gaat uit van een gasprijs van € 1,40 per m³." .
+
+<https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1,verplicht-aannemer>
+    a cprmv:Rule ;
+    cprmv:id "verplicht-aannemer" ;
+    cprmv:definition "Nee. Het advies is alleen ter informatie. U kiest zelf of en met welke aannemer u verder gaat." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

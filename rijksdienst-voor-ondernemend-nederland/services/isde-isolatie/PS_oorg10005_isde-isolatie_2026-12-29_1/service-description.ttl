@@ -1,0 +1,109 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix cpsv:         <http://purl.org/vocab/cpsv#> .
+@prefix cv:           <http://data.europa.eu/m8g/> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+@prefix time:         <http://www.w3.org/2006/time#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+@prefix top:          <https://identifier.overheid.nl/tooi/def/thes/top/> .
+@prefix lang:         <http://publications.europa.eu/resource/authority/language/> .
+@prefix chan:         <http://data.europa.eu/snb/com-channel/> .
+@prefix locn:         <http://www.w3.org/ns/locn#> .
+@prefix foaf:         <http://xmlns.com/foaf/0.1/> .
+
+# --- This version of the description (written by the publish step).
+
+<https://cprmv.open-regels.nl/rules/PS_oorg10005_isde-isolatie_2026-12-29_1>
+    a cprmvp:ServiceDescription ;
+    dct:identifier "PS_oorg10005_isde-isolatie_2026-12-29_1" ;
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> ;
+    dct:issued "2026-12-29"^^xsd:date .
+
+# --- The service description: plain CPSV-AP.
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/>
+    a cpsv:PublicService ;
+    dct:identifier "rvo-isde-isolatiemaatregelen" ;
+    dct:title "ISDE: subsidie voor isolatiemaatregelen"@nl ,
+              "ISDE: subsidy for insulation measures"@en ;
+    dct:description "Voorbeeld (concept): Met de Investeringssubsidie duurzame energie en energiebesparing (ISDE) krijgen woningeigenaren subsidie voor onder meer dakisolatie (Regeling nationale EZK- en LNV-subsidies, artikel 4.5.2)."@nl ,
+                    "Example (draft): with the Investment subsidy for sustainable energy and energy saving (ISDE), homeowners get a subsidy for, among other things, roof insulation (Regeling nationale EZK- en LNV-subsidies, article 4.5.2)."@en ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cv:thematicArea top:c_f4f1867a ,
+                    top:c_a6a9eddd ;
+    dcat:keyword "ISDE"@nl ,
+                 "isolatie"@nl ,
+                 "insulation subsidy"@en ;
+    dct:hasPart <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/contractbeheer> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning> ;
+    cv:hasLegalResource <https://wetten.overheid.nl/BWBR0035474/2026-12-22> ;
+    dct:language lang:NLD .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/contractbeheer>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ContractManagementProcess ;
+    dct:identifier "rvo-isde-isolatiemaatregelen-contractbeheer" ;
+    dct:title "ISDE: subsidie voor isolatiemaatregelen: contractbeheer"@nl ;
+    dct:description "Vaststellen en onderhouden van de rekenregels voor isolatiemaatregelen, op grond van de regeling."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cpsv:produces <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/BWBR0035474_2026-12-22_0> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ExecutionProcess ;
+    dct:identifier "rvo-isde-isolatiemaatregelen-uitvoering" ;
+    dct:title "ISDE: subsidie voor isolatiemaatregelen: uitvoering"@nl ;
+    dct:description "Behandelen van ISDE-aanvragen en afgeven van de subsidiebeschikking."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cpsv:produces <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/output/beschikking> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cv:hasChannel <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/kanaal/web> ;
+    cv:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/kanaal/web/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/output/beschikking>
+    a cv:Output ;
+    dct:identifier "beschikking" ;
+    dct:title "Subsidiebeschikking ISDE isolatie"@nl ;
+    dct:conformsTo <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/kanaal/web>
+    a cv:Channel ;
+    dct:identifier "web" ;
+    dct:type chan:b37115f83e ;
+    dct:description "Aanvragen via mijn.rvo.nl."@nl ;
+    cv:ownedBy <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cprmvp:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/kanaal/web/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/uitvoering/kanaal/web/contactpunt>
+    a cv:ContactPoint ;
+    cv:contactPage <https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen> .
+
+<https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen>
+    a foaf:Document .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning>
+    a cpsv:PublicService ;
+    dct:type cprmvp:SupportProcess ;
+    dct:identifier "rvo-isde-isolatiemaatregelen-ondersteuning" ;
+    dct:title "ISDE: subsidie voor isolatiemaatregelen: ondersteuning"@nl ;
+    dct:description "Vragen over de ISDE."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cv:hasChannel <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning/kanaal/telefoon> ;
+    cv:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning/kanaal/telefoon/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning/kanaal/telefoon>
+    a cv:Channel ;
+    dct:identifier "telefoon" ;
+    dct:type chan:c05134f579 ;
+    dct:description "RVO, telefonisch."@nl ;
+    cv:ownedBy <https://identifier.overheid.nl/tooi/id/oorg/oorg10005> ;
+    cprmvp:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning/kanaal/telefoon/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/ondersteuning/kanaal/telefoon/contactpunt>
+    a cv:ContactPoint ;
+    cv:telephone "088 042 42 42" ;
+    cv:openingHours [ a time:TemporalEntity ; dct:description "ma–vr 08:30–17:00"@nl ] .

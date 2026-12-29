@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1" ;
+    dct:title "Vragen prognose inkomstenbelasting 2026 (nl)"@nl ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-belastingdienst/loonheffingen-pa/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_pa_prognose_2026_2026-12-19_5> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,voor-wie> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,waarom-bijbetalen> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,wat-rekent-de-app-uit> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,welke-gegevens> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,lijfrente-toevoegen> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,wat-is-een-indicatie> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,gegevens-ontbreken> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,loonheffingskorting> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,voorlopige-aanslag> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,geen-besluit> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,niet-berekenbaar> <https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,contact> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,voor-wie>
+    a cprmv:Rule ;
+    cprmv:id "voor-wie" ;
+    cprmv:definition "Voor mensen die het hele jaar 2026 de AOW-leeftijd hebben en in Nederland wonen. U krijgt AOW en daarnaast een pensioen of een lijfrente. Werkt u er nog naast? Dan telt uw loon ook mee. De berekening is alleen voor het jaar 2026." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,waarom-bijbetalen>
+    a cprmv:Rule ;
+    cprmv:id "waarom-bijbetalen" ;
+    cprmv:definition "Elke instantie die u geld betaalt, houdt zelf loonheffing in. Elke instantie ziet alleen haar eigen uitkering. Zij rekent met het lage tarief en vaak met de volle heffingskorting. Samen is uw inkomen hoger. Daardoor wordt er in het hele jaar vaak te weinig ingehouden. Dat merkt u pas als u de aanslag krijgt." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,wat-rekent-de-app-uit>
+    a cprmv:Rule ;
+    cprmv:id "wat-rekent-de-app-uit" ;
+    cprmv:definition "We tellen al uw inkomsten over 2026 samen. Daarover berekenen we de belasting en de premies, de bijdrage voor de zorgverzekering (Zvw) en de heffingskortingen die bij uw inkomen horen. Daarna trekken we af wat de instanties al hebben ingehouden of nog gaan inhouden. Betaalt u al een voorlopige aanslag? Dan trekken we die ook af. Wat overblijft, moet u waarschijnlijk bijbetalen of krijgt u terug." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,welke-gegevens>
+    a cprmv:Rule ;
+    cprmv:id "welke-gegevens" ;
+    cprmv:definition "Alleen de gegevens in Mijn gegevens op deze telefoon. Bijvoorbeeld uw geboortedatum, sinds wanneer u AOW krijgt, uw uitkeringen en wat daarop al is ingehouden. Uw gegevens gaan niet naar internet. De regels voor de berekening halen we één keer op en bewaren we op uw telefoon." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,lijfrente-toevoegen>
+    a cprmv:Rule ;
+    cprmv:id "lijfrente-toevoegen" ;
+    cprmv:definition "Een lijfrente van een bank of verzekeraar staat niet in de gegevens die wij kunnen ophalen. Vul hem zelf aan bij Inkomsten toevoegen. Dan klopt de berekening beter. Omdat u de gegevens zelf hebt opgegeven, noemen we de uitkomst daarna een indicatie." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,wat-is-een-indicatie>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-een-indicatie" ;
+    cprmv:definition "We hebben een uitkomst, maar die is niet zeker. Dat kan verschillende oorzaken hebben. De bedragen en percentages voor 2026 zijn nog niet allemaal bevestigd. U hebt zelf iets aangevuld. Bij een instantie weten we niet of de loonheffingskorting aanstaat. U hebt nog niet bevestigd dat dit al uw inkomsten zijn. Of er ontbreekt iets wat we niet hebben meegeteld, zoals inkomen uit sparen en beleggen. Bij de uitkomst staat welke reden voor u geldt." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,gegevens-ontbreken>
+    a cprmv:Rule ;
+    cprmv:id "gegevens-ontbreken" ;
+    cprmv:definition "Bij de uitkomst staat welke gegevens ontbreken en van welke instantie. Vraag die instantie om een uitkeringsspecificatie. Daarop staan de gegevens die nu ontbreken. Bereken daarna opnieuw." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,loonheffingskorting>
+    a cprmv:Rule ;
+    cprmv:id "loonheffingskorting" ;
+    cprmv:definition "Met de loonheffingskorting houdt een instantie minder loonheffing in. U krijgt de heffingskorting maar één keer. Staat hij bij meer dan één instantie aan, dan wordt er te weinig ingehouden. De app laat zien wat er gebeurt als de korting bij maar één instantie aanstaat. Dan wordt er per maand meer ingehouden en hoeft u bij de aanslag minder bij te betalen. Vraag de andere instanties om de korting uit te zetten." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,voorlopige-aanslag>
+    a cprmv:Rule ;
+    cprmv:id "voorlopige-aanslag" ;
+    cprmv:definition "Met een voorlopige aanslag betaalt u wat u waarschijnlijk moet bijbetalen al in dit jaar, in termijnen. Dan hoeft u later niet alles in één keer te betalen. Moet u volgens de berekening bijbetalen, dan laat de app zien hoeveel termijnen het zijn en hoe hoog elke termijn ongeveer is. Bekijk bij de Belastingdienst of aanvragen of aanpassen bij u past." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,geen-besluit>
+    a cprmv:Rule ;
+    cprmv:id "geen-besluit" ;
+    cprmv:definition "Nee. Deze berekening is een hulpmiddel en geen besluit. De Belastingdienst stelt uw belasting vast in de aanslag. Daar kan een ander bedrag uitkomen, bijvoorbeeld als uw inkomsten nog veranderen. De bedragen en percentages voor 2026 zijn nog niet allemaal bevestigd. Krijgt u een nieuwe uitkeringsspecificatie? Bereken het dan opnieuw." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,niet-berekenbaar>
+    a cprmv:Rule ;
+    cprmv:id "niet-berekenbaar" ;
+    cprmv:definition "Dat kan verschillende redenen hebben. U woont volgens de Belastingdienst niet in Nederland. U hebt inkomsten die deze berekening niet kent. Of u hebt niet het hele jaar 2026 de AOW-leeftijd. Voor die situaties kunnen we uw belasting hier niet berekenen. Het kan ook zijn dat er gegevens ontbreken. Bij de uitkomst staat de reden. Past uw situatie niet? Vraag de Belastingdienst om advies." .
+
+<https://cprmv.open-regels.nl/rules/QA_loonheffingen-pa-nl_oorg12368_2026-12-29_1,contact>
+    a cprmv:Rule ;
+    cprmv:id "contact" ;
+    cprmv:definition "Bij de BelastingTelefoon: 0800-0543, gratis. Maandag tot en met donderdag van 08:00 tot 20:00 uur, vrijdag van 08:00 tot 17:00 uur. Vanuit het buitenland belt u +31 555 385 385." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

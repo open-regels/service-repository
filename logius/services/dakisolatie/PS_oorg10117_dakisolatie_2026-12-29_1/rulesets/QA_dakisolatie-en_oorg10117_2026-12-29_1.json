@@ -1,0 +1,76 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg/qa.en",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg",
+  "language": "en",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "wie-kan-subsidie-krijgen",
+      "question": "Who can get a subsidy for roof insulation?",
+      "answer": "You can get a subsidy if you own the home and live in it yourself. The home was built before 2019, or the permit was applied for before 1 July 2018. Do you rent? Then you cannot get this subsidy. Ask your landlord whether they will insulate the roof."
+    },
+    {
+      "id": "hoe-is-dit-advies-berekend",
+      "question": "How was this advice calculated?",
+      "answer": "The advice was calculated from the details of your roof and the insulation it has now. The calculation rules are fixed. With the advice you can see which prices and assumptions the calculation uses. It is an indication: a contractor can tell you the real costs.",
+      "basedOn": ["huidige_r_waarde", "dak_oppervlakte_m2", "lambda_w_mk", "materiaal_cost_per_m3", "install_cost_per_m2_per_100mm"]
+    },
+    {
+      "id": "hoe-groot-moet-mijn-dak-zijn",
+      "question": "How large must my roof be?",
+      "answer": "You insulate at least 20 m² of your roof. If it is less, you get no subsidy. You get a subsidy for at most 200 m². If you insulate more, you get no subsidy for the part above 200 m².",
+      "basedOn": ["dak_oppervlakte_m2", "subsidie_min_m2", "subsidie_max_m2"]
+    },
+    {
+      "id": "wat-is-de-r-waarde",
+      "question": "What is the R value, and which one do I need?",
+      "answer": "The R value shows how well your roof keeps the heat in. The higher, the better. For the subsidy, the insulation you add has an R value (Rd value) of at least 3.5. That is about 12 cm of ordinary insulation. Is your home a listed monument? Then 2.5 is enough.",
+      "basedOn": ["delta_r", "extra_dikte_mm", "subsidie_min_rd"]
+    },
+    {
+      "id": "hoeveel-subsidie",
+      "question": "How much subsidy can I get?",
+      "answer": "You get €16.25 per m² of roof, for at most 200 m². So that is at most €3,250. You never get more than the work costs. The amount in the advice is an indication. RVO decides how much you get.",
+      "basedOn": ["subsidie", "subsidie_per_m2"]
+    },
+    {
+      "id": "waarom-dit-advies",
+      "question": "Why do you advise this R value?",
+      "answer": "We show the cheapest option that gets you a subsidy. Do you want thicker insulation? That is allowed. It costs more, but you also save more on gas. The subsidy per m² stays the same.",
+      "basedOn": ["aanbevolen", "aanbeveling"]
+    },
+    {
+      "id": "combineren-met-andere-maatregel",
+      "question": "Do I get more subsidy if I have other work done too?",
+      "answer": "Yes. Will you have another measure carried out within 24 months, such as wall insulation, floor insulation, HR++ glazing or a heat pump? Then you get twice as much subsidy per m². Do you choose biobased insulation material? Then you get €5 per m² extra. This advice does not include that yet."
+    },
+    {
+      "id": "wanneer-aanvragen",
+      "question": "When do I apply for the subsidy?",
+      "answer": "First you have the roof insulated. Then you apply to RVO for the subsidy, within 24 months after the insulation was fitted. You cannot apply in advance. The money for 2026 has run out. From 5 January 2027 you can apply again."
+    },
+    {
+      "id": "welk-bewijs",
+      "question": "What do I need for the application?",
+      "answer": "You need an invoice and proof that you have paid. The invoice shows the date, the number of m², the thickness, the insulation value and the type of insulation. Also ask the contractor to put the reporting code (meldcode) of the material on the invoice. You send a photo that shows the work and your house."
+    },
+    {
+      "id": "zelf-isoleren",
+      "question": "May I insulate the roof myself?",
+      "answer": "Yes, but then you get no subsidy. For the subsidy, a construction company fits the insulation."
+    },
+    {
+      "id": "wat-bespaar-ik",
+      "question": "How much do I save each year?",
+      "answer": "That depends on how well your roof is insulated now and how large it is. In the advice you can see roughly how much you save on gas each year, and after how many years you have earned back the costs. The calculation assumes a gas price of €1.40 per m³.",
+      "basedOn": ["besparing_jaar", "terugverdientijd", "graaddagen", "kwh_per_m3_gas", "gasprijs_per_m3"]
+    },
+    {
+      "id": "verplicht-aannemer",
+      "question": "Do I have to choose a contractor?",
+      "answer": "No. The advice is for information only. You decide yourself whether and with which contractor you go ahead."
+    }
+  ]
+}
