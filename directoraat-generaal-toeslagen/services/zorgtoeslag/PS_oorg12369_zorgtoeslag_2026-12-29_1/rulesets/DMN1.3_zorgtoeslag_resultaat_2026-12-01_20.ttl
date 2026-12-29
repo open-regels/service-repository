@@ -1,0 +1,186 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20>
+    a cprmv:RuleSet ;
+    cprmv:id "DMN1.3_zorgtoeslag_resultaat_2026-12-01_20" ;
+    dct:title "DMN 1.3 DMN1.3_zorgtoeslag_resultaat" ;
+    cprmv:hasMethod cprmvmethods:dmn13 ;
+    cprmv:validFrom "2026-01-01"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-toeslagen/zorgtoeslag/> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpDatumBerekening> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpLaatsteDagVorigeMaand> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpLaatsteDagHuidigeMaand> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_overlijdensdatum> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_woonachtigNL> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_rechtmatigVerblijfNL> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_statusZorgverzekerd> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_gedetineerd> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_toetsingsinkomen> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_woonlandfactorBuitenland> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_STANDAARDPREMIE> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DREMPELINKOMEN> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DOELMATIGHEIDSGRENS> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DREMPEL_PCT_ZP> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_OVERSCHOT_PCT_ZP> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_MEERDERJARIGHEIDSLEEFTIJD> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_MAX_ZORGTOESLAG_ZP> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_NORMPREMIE_OVER_DREMPEL_ZP> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,zorgtoeslag_resultaat> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,leeftijd> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,meerderjarigDezeMaand> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtgevendeLeeftijd> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,inLeven> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,statusRouteOk> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtOpToeslag> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtOpToeslagAanvraag> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,woonlandfactor> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,standaardpremie> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,inkomenBovenDrempel> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,normpremie> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslagOntbrekendeDraagkracht> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslagBasis> <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslag> ) .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpDatumBerekening>
+    a cprmv:Rule ;
+    cprmv:id "in_leeftijdOpDatumBerekening" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpLaatsteDagVorigeMaand>
+    a cprmv:Rule ;
+    cprmv:id "in_leeftijdOpLaatsteDagVorigeMaand" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_leeftijdOpLaatsteDagHuidigeMaand>
+    a cprmv:Rule ;
+    cprmv:id "in_leeftijdOpLaatsteDagHuidigeMaand" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_overlijdensdatum>
+    a cprmv:Rule ;
+    cprmv:id "in_overlijdensdatum" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_woonachtigNL>
+    a cprmv:Rule ;
+    cprmv:id "in_woonachtigNL" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_rechtmatigVerblijfNL>
+    a cprmv:Rule ;
+    cprmv:id "in_rechtmatigVerblijfNL" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_statusZorgverzekerd>
+    a cprmv:Rule ;
+    cprmv:id "in_statusZorgverzekerd" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_gedetineerd>
+    a cprmv:Rule ;
+    cprmv:id "in_gedetineerd" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_toetsingsinkomen>
+    a cprmv:Rule ;
+    cprmv:id "in_toetsingsinkomen" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,in_woonlandfactorBuitenland>
+    a cprmv:Rule ;
+    cprmv:id "in_woonlandfactorBuitenland" ;
+    cprmv:definition "" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_STANDAARDPREMIE>
+    a cprmv:Rule ;
+    cprmv:id "p_STANDAARDPREMIE" ;
+    cprmv:definition "1987" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DREMPELINKOMEN>
+    a cprmv:Rule ;
+    cprmv:id "p_DREMPELINKOMEN" ;
+    cprmv:definition "26819" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DOELMATIGHEIDSGRENS>
+    a cprmv:Rule ;
+    cprmv:id "p_DOELMATIGHEIDSGRENS" ;
+    cprmv:definition "23.5" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_DREMPEL_PCT_ZP>
+    a cprmv:Rule ;
+    cprmv:id "p_DREMPEL_PCT_ZP" ;
+    cprmv:definition "1.879" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_OVERSCHOT_PCT_ZP>
+    a cprmv:Rule ;
+    cprmv:id "p_OVERSCHOT_PCT_ZP" ;
+    cprmv:definition "13.67" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_MEERDERJARIGHEIDSLEEFTIJD>
+    a cprmv:Rule ;
+    cprmv:id "p_MEERDERJARIGHEIDSLEEFTIJD" ;
+    cprmv:definition "18" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_MAX_ZORGTOESLAG_ZP>
+    a cprmv:Rule ;
+    cprmv:id "p_MAX_ZORGTOESLAG_ZP" ;
+    cprmv:definition "1483" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,p_NORMPREMIE_OVER_DREMPEL_ZP>
+    a cprmv:Rule ;
+    cprmv:id "p_NORMPREMIE_OVER_DREMPEL_ZP" ;
+    cprmv:definition "503.93" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,zorgtoeslag_resultaat>
+    a cprmv:Rule ;
+    cprmv:id "zorgtoeslag_resultaat" ;
+    cprmv:definition "rechtOpToeslagAanvraag amountYear - - rechtOpToeslagAanvraag if rechtOpToeslagAanvraag then amountYear else 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,leeftijd>
+    a cprmv:Rule ;
+    cprmv:id "leeftijd" ;
+    cprmv:definition "leeftijdOpDatumBerekening" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,meerderjarigDezeMaand>
+    a cprmv:Rule ;
+    cprmv:id "meerderjarigDezeMaand" ;
+    cprmv:definition "(leeftijdOpLaatsteDagVorigeMaand < MEERDERJARIGHEIDSLEEFTIJD)        and        (leeftijdOpLaatsteDagHuidigeMaand = MEERDERJARIGHEIDSLEEFTIJD)" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtgevendeLeeftijd>
+    a cprmv:Rule ;
+    cprmv:id "rechtgevendeLeeftijd" ;
+    cprmv:definition "(leeftijd >= MEERDERJARIGHEIDSLEEFTIJD) and (meerderjarigDezeMaand = false)" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,inLeven>
+    a cprmv:Rule ;
+    cprmv:id "inLeven" ;
+    cprmv:definition "overlijdensdatum = null" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,statusRouteOk>
+    a cprmv:Rule ;
+    cprmv:id "statusRouteOk" ;
+    cprmv:definition "(          (rechtmatigVerblijfNL and statusZorgverzekerd = Binnenlands zorgverzekerd)          or          ((woonachtigNL = false) and (statusZorgverzekerd = Buitenlands verdragsgerechtigd or statusZorgverzekerd = Binnenlands zorgverzekerd))        )" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtOpToeslag>
+    a cprmv:Rule ;
+    cprmv:id "rechtOpToeslag" ;
+    cprmv:definition "statusRouteOk and rechtgevendeLeeftijd and (gedetineerd = false) and inLeven" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,rechtOpToeslagAanvraag>
+    a cprmv:Rule ;
+    cprmv:id "rechtOpToeslagAanvraag" ;
+    cprmv:definition "eligible" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,woonlandfactor>
+    a cprmv:Rule ;
+    cprmv:id "woonlandfactor" ;
+    cprmv:definition "if statusZorgverzekerd = Binnenlands zorgverzekerd then 1        else if statusZorgverzekerd = Buitenlands verdragsgerechtigd then woonlandfactorBuitenland        else 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,standaardpremie>
+    a cprmv:Rule ;
+    cprmv:id "standaardpremie" ;
+    cprmv:definition "STANDAARDPREMIE * woonlandfactor" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,inkomenBovenDrempel>
+    a cprmv:Rule ;
+    cprmv:id "inkomenBovenDrempel" ;
+    cprmv:definition "if toetsingsinkomen = null then null        else if (toetsingsinkomen - DREMPELINKOMEN) > 0 then (toetsingsinkomen - DREMPELINKOMEN) else 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,normpremie>
+    a cprmv:Rule ;
+    cprmv:id "normpremie" ;
+    cprmv:definition "if inkomenBovenDrempel = null then null        else NORMPREMIE_OVER_DREMPEL_ZP + ((OVERSCHOT_PCT_ZP / 100) * inkomenBovenDrempel)" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslagOntbrekendeDraagkracht>
+    a cprmv:Rule ;
+    cprmv:id "jaarbedragToeslagOntbrekendeDraagkracht" ;
+    cprmv:definition "if rechtOpToeslagAanvraag and toetsingsinkomen = null then null else 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslagBasis>
+    a cprmv:Rule ;
+    cprmv:id "jaarbedragToeslagBasis" ;
+    cprmv:definition "if rechtOpToeslagAanvraag = false then 0        else if toetsingsinkomen = null then null        else if (standaardpremie - normpremie) > 0 then (standaardpremie - normpremie) else 0" .
+
+<https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20,jaarbedragToeslag>
+    a cprmv:Rule ;
+    cprmv:id "jaarbedragToeslag" ;
+    cprmv:definition "if jaarbedragToeslagBasis = null then null        else if jaarbedragToeslagBasis < DOELMATIGHEIDSGRENS then 0        else if jaarbedragToeslagBasis > MAX_ZORGTOESLAG_ZP then MAX_ZORGTOESLAG_ZP        else jaarbedragToeslagBasis" .
+
+cprmvmethods:dmn13
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:FormalisationMethod ,
+                     cprmv:PublicationMethod ;
+    cprmv:id "DMN 1.3"@en ,
+             "DMN 1.3"@nl .

@@ -1,0 +1,129 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026/binding",
+  "type": "pra:DecisionBinding",
+  "explains": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026",
+  "decisionKey": "zorgtoeslag_resultaat",
+  "decisions": [
+    "zorgtoeslag_resultaat",
+    "statusRouteOk",
+    "rechtgevendeLeeftijd",
+    "inLeven",
+    "woonlandfactor",
+    "standaardpremie",
+    "inkomenBovenDrempel",
+    "normpremie",
+    "jaarbedragToeslagBasis"
+  ],
+  "fields": [
+    { "id": "persoon.leeftijdsgroep", "type": "code", "options": ["JONGER_DAN_18", "DEZE_MAAND_18", "18_OF_OUDER"] },
+    {
+      "id": "persoon.woonland",
+      "type": "code",
+      "options": [
+        "NL", "BE", "BA", "BG", "CY", "DK", "DE", "EE", "FI", "FR", "GR", "HU", "IE", "IS", "IT", "CV", "HR", "LV", "LI",
+        "LT", "LU", "MT", "MA", "ME", "MK", "NO", "AT", "PL", "PT", "RO", "RS", "SI", "SK", "ES", "CZ", "TN", "TR", "GB",
+        "SE", "CH", "ANDERS"
+      ]
+    },
+    { "id": "persoon.rechtmatigVerblijf", "type": "boolean" },
+    { "id": "zorgverzekering.soort", "type": "code", "options": ["NEDERLANDS", "VERDRAGSGERECHTIGD", "GEEN"] },
+    { "id": "persoon.gedetineerd", "type": "boolean" },
+    { "id": "inkomen.toetsingsinkomen", "type": "euro" }
+  ],
+  "inputs": {
+    "leeftijdOpDatumBerekening": {
+      "field": "persoon.leeftijdsgroep",
+      "required": true,
+      "map": { "JONGER_DAN_18": 17, "DEZE_MAAND_18": 18, "18_OF_OUDER": 18 }
+    },
+    "leeftijdOpLaatsteDagVorigeMaand": {
+      "field": "persoon.leeftijdsgroep",
+      "map": { "JONGER_DAN_18": 17, "DEZE_MAAND_18": 17, "18_OF_OUDER": 18 }
+    },
+    "leeftijdOpLaatsteDagHuidigeMaand": {
+      "field": "persoon.leeftijdsgroep",
+      "map": { "JONGER_DAN_18": 17, "DEZE_MAAND_18": 18, "18_OF_OUDER": 18 }
+    },
+    "overlijdensdatum": { "constant": null },
+    "woonachtigNL": {
+      "field": "persoon.woonland",
+      "required": true,
+      "map": { "NL": true },
+      "default": false
+    },
+    "rechtmatigVerblijfNL": { "field": "persoon.rechtmatigVerblijf", "required": true },
+    "statusZorgverzekerd": {
+      "field": "zorgverzekering.soort",
+      "required": true,
+      "map": {
+        "NEDERLANDS": "Binnenlands zorgverzekerd",
+        "VERDRAGSGERECHTIGD": "Buitenlands verdragsgerechtigd",
+        "GEEN": "Niet zorgverzekerd"
+      }
+    },
+    "gedetineerd": { "field": "persoon.gedetineerd", "required": true },
+    "toetsingsinkomen": { "field": "inkomen.toetsingsinkomen", "required": true },
+    "woonlandfactorBuitenland": {
+      "field": "persoon.woonland",
+      "map": {
+        "NL": 1,
+        "BE": 0.8165,
+        "BA": 0.0881,
+        "BG": 0.1363,
+        "CY": 0.4498,
+        "DK": 1,
+        "DE": 1,
+        "EE": 0.3057,
+        "FI": 0.8148,
+        "FR": 0.8304,
+        "GR": 0.2206,
+        "HU": 0.1887,
+        "IE": 0.9789,
+        "IS": 1,
+        "IT": 0.4641,
+        "CV": 0.0346,
+        "HR": 0.3201,
+        "LV": 0.211,
+        "LI": 1,
+        "LT": 0.2459,
+        "LU": 0.843,
+        "MT": 0.437,
+        "MA": 0.0212,
+        "ME": 0.1202,
+        "MK": 0.0599,
+        "NO": 1,
+        "AT": 0.9177,
+        "PL": 0.194,
+        "PT": 0.3205,
+        "RO": 0.1453,
+        "RS": 0.1118,
+        "SI": 0.4029,
+        "SK": 0.2684,
+        "ES": 0.4408,
+        "CZ": 0.4257,
+        "TN": 0.0306,
+        "TR": 0.0682,
+        "GB": 0.8498,
+        "SE": 1,
+        "CH": 1
+      },
+      "default": 0
+    }
+  },
+  "outputs": {
+    "inScope": "eligible",
+    "trace": [
+      "statusRouteOk",
+      "rechtgevendeLeeftijd",
+      "inLeven",
+      "eligible",
+      "woonlandfactor",
+      "standaardpremie",
+      "inkomenBovenDrempel",
+      "normpremie",
+      "jaarbedragToeslagBasis",
+      "amountYear"
+    ]
+  }
+}

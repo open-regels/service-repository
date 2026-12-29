@@ -1,0 +1,81 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/pa-prognose-inkomstenbelasting-2026/qa.en",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/pa-prognose-inkomstenbelasting-2026",
+  "language": "en",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "voor-wie",
+      "question": "Who is this calculation for?",
+      "answer": "For people who are of AOW (state pension) age for the whole of 2026 and live in the Netherlands. You receive AOW and also a pension or an annuity. Do you still work as well? Then your wages count too. The calculation is only for the year 2026.",
+      "basedOn": ["belastingplicht_en_scope", "tariefgroep"]
+    },
+    {
+      "id": "waarom-bijbetalen",
+      "question": "Why might I have to pay extra?",
+      "answer": "Each organisation that pays you deducts payroll tax itself. Each organisation only sees its own payment. It uses the low rate and often the full tax credit. But together, your income is higher. As a result, too little tax is often deducted over the whole year. You only notice this when you receive your tax assessment.",
+      "basedOn": ["belasting_box1", "toepasbare_heffingskortingen", "meervoudige_loonheffingskorting"]
+    },
+    {
+      "id": "wat-rekent-de-app-uit",
+      "question": "What does the app calculate?",
+      "answer": "We add up all your income for 2026. On that total, we calculate the tax and the contributions, the health insurance contribution (Zvw) and the tax credits that match your income. Then we subtract what the organisations have already deducted or will still deduct. Are you already paying a voorlopige aanslag (provisional assessment)? Then we subtract that too. What remains is the amount you will probably have to pay extra or get back.",
+      "basedOn": ["belastbaar_inkomen", "belasting_box1", "toepasbare_heffingskortingen", "bijdrage_zvw", "voorheffingen", "verwacht_saldo"]
+    },
+    {
+      "id": "welke-gegevens",
+      "question": "What data does the app use?",
+      "answer": "Only the data in My data on this phone. For example your date of birth, since when you have received AOW, your payments and what has already been deducted from them. Your data is not sent over the internet. We download the rules for the calculation once and store them on your phone.",
+      "basedOn": ["persoon", "bronnen", "aanslag"]
+    },
+    {
+      "id": "lijfrente-toevoegen",
+      "question": "My annuity is not listed. What should I do?",
+      "answer": "An annuity from a bank or insurer is not in the data that we can retrieve. Add it yourself under Add income. Then the calculation will be more accurate. Because you entered the data yourself, we then call the result an indication.",
+      "basedOn": ["bronnen", "berekeningsstatus", "acties"]
+    },
+    {
+      "id": "wat-is-een-indicatie",
+      "question": "What does it mean when the result is an indication?",
+      "answer": "We have a result, but it is not certain. There can be several reasons for this. Not all amounts and percentages for 2026 have been confirmed yet. You added something yourself. For one organisation, we do not know whether the loonheffingskorting (payroll tax credit) is switched on. You have not yet confirmed that this is all your income. Or something is missing that we did not count, such as income from savings and investments. The result shows which reason applies to you.",
+      "basedOn": ["berekeningsstatus", "parameters_2026"]
+    },
+    {
+      "id": "gegevens-ontbreken",
+      "question": "The app says data is missing. What now?",
+      "answer": "The result shows which data is missing and from which organisation. Ask that organisation for a payment specification (uitkeringsspecificatie). It shows the data that is missing now. Then calculate again.",
+      "basedOn": ["berekeningsstatus", "acties"]
+    },
+    {
+      "id": "loonheffingskorting",
+      "question": "What is the loonheffingskorting and why at only one organisation?",
+      "answer": "With the loonheffingskorting (payroll tax credit), an organisation deducts less payroll tax. You only get the tax credit once. If it is switched on at more than one organisation, too little is deducted. The app shows what happens if the tax credit is switched on at only one organisation. Then more is deducted each month and you have less to pay extra at the tax assessment. Ask the other organisations to switch the tax credit off.",
+      "basedOn": ["meervoudige_loonheffingskorting", "verwacht_saldo"]
+    },
+    {
+      "id": "voorlopige-aanslag",
+      "question": "What is a voorlopige aanslag and how does it help me?",
+      "answer": "With a voorlopige aanslag (provisional assessment), you already pay what you will probably have to pay extra during this year, in instalments. Then you do not have to pay everything at once later. If the calculation shows that you have to pay extra, the app shows how many instalments there are and about how much each instalment is. Check with the Belastingdienst (Dutch Tax Administration) whether applying for one or changing it suits you.",
+      "basedOn": ["verwacht_saldo", "acties"]
+    },
+    {
+      "id": "geen-besluit",
+      "question": "Is the result what I really have to pay?",
+      "answer": "No. This calculation is a tool to help you, not a decision. The Belastingdienst (Dutch Tax Administration) sets your tax in the tax assessment. The amount may be different, for example if your income still changes. Not all amounts and percentages for 2026 have been confirmed yet. Do you receive a new payment specification? Then calculate again.",
+      "basedOn": ["berekeningsstatus", "parameters_2026"]
+    },
+    {
+      "id": "niet-berekenbaar",
+      "question": "Why can the app not calculate my tax?",
+      "answer": "There can be several reasons. According to the Belastingdienst, you do not live in the Netherlands. You have income that this calculation does not know. Or you are not of AOW age for the whole of 2026. For those situations, we cannot calculate your tax here. It may also be that data is missing. The result shows the reason. Does your situation not fit? Ask the Belastingdienst for advice.",
+      "basedOn": ["belastingplicht_en_scope", "tariefgroep", "berekeningsstatus", "acties"]
+    },
+    {
+      "id": "contact",
+      "question": "Where can I go with questions?",
+      "answer": "To the BelastingTelefoon (tax information line): 0800-0543, free of charge. Monday to Thursday from 08:00 to 20:00, Friday from 08:00 to 17:00. From abroad, call +31 555 385 385."
+    }
+  ]
+}

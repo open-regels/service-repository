@@ -1,0 +1,81 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/pa-prognose-inkomstenbelasting-2026/qa.nl",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/pa-prognose-inkomstenbelasting-2026",
+  "language": "nl",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "voor-wie",
+      "question": "Voor wie is deze berekening?",
+      "answer": "Voor mensen die het hele jaar 2026 de AOW-leeftijd hebben en in Nederland wonen. U krijgt AOW en daarnaast een pensioen of een lijfrente. Werkt u er nog naast? Dan telt uw loon ook mee. De berekening is alleen voor het jaar 2026.",
+      "basedOn": ["belastingplicht_en_scope", "tariefgroep"]
+    },
+    {
+      "id": "waarom-bijbetalen",
+      "question": "Waarom moet ik misschien bijbetalen?",
+      "answer": "Elke instantie die u geld betaalt, houdt zelf loonheffing in. Elke instantie ziet alleen haar eigen uitkering. Zij rekent met het lage tarief en vaak met de volle heffingskorting. Samen is uw inkomen hoger. Daardoor wordt er in het hele jaar vaak te weinig ingehouden. Dat merkt u pas als u de aanslag krijgt.",
+      "basedOn": ["belasting_box1", "toepasbare_heffingskortingen", "meervoudige_loonheffingskorting"]
+    },
+    {
+      "id": "wat-rekent-de-app-uit",
+      "question": "Wat rekent de app uit?",
+      "answer": "We tellen al uw inkomsten over 2026 samen. Daarover berekenen we de belasting en de premies, de bijdrage voor de zorgverzekering (Zvw) en de heffingskortingen die bij uw inkomen horen. Daarna trekken we af wat de instanties al hebben ingehouden of nog gaan inhouden. Betaalt u al een voorlopige aanslag? Dan trekken we die ook af. Wat overblijft, moet u waarschijnlijk bijbetalen of krijgt u terug.",
+      "basedOn": ["belastbaar_inkomen", "belasting_box1", "toepasbare_heffingskortingen", "bijdrage_zvw", "voorheffingen", "verwacht_saldo"]
+    },
+    {
+      "id": "welke-gegevens",
+      "question": "Welke gegevens gebruikt de app?",
+      "answer": "Alleen de gegevens in Mijn gegevens op deze telefoon. Bijvoorbeeld uw geboortedatum, sinds wanneer u AOW krijgt, uw uitkeringen en wat daarop al is ingehouden. Uw gegevens gaan niet naar internet. De regels voor de berekening halen we één keer op en bewaren we op uw telefoon.",
+      "basedOn": ["persoon", "bronnen", "aanslag"]
+    },
+    {
+      "id": "lijfrente-toevoegen",
+      "question": "Mijn lijfrente staat er niet bij. Wat moet ik doen?",
+      "answer": "Een lijfrente van een bank of verzekeraar staat niet in de gegevens die wij kunnen ophalen. Vul hem zelf aan bij Inkomsten toevoegen. Dan klopt de berekening beter. Omdat u de gegevens zelf hebt opgegeven, noemen we de uitkomst daarna een indicatie.",
+      "basedOn": ["bronnen", "berekeningsstatus", "acties"]
+    },
+    {
+      "id": "wat-is-een-indicatie",
+      "question": "Wat betekent het als de uitkomst een indicatie is?",
+      "answer": "We hebben een uitkomst, maar die is niet zeker. Dat kan verschillende oorzaken hebben. De bedragen en percentages voor 2026 zijn nog niet allemaal bevestigd. U hebt zelf iets aangevuld. Bij een instantie weten we niet of de loonheffingskorting aanstaat. U hebt nog niet bevestigd dat dit al uw inkomsten zijn. Of er ontbreekt iets wat we niet hebben meegeteld, zoals inkomen uit sparen en beleggen. Bij de uitkomst staat welke reden voor u geldt.",
+      "basedOn": ["berekeningsstatus", "parameters_2026"]
+    },
+    {
+      "id": "gegevens-ontbreken",
+      "question": "De app zegt dat er gegevens ontbreken. Wat nu?",
+      "answer": "Bij de uitkomst staat welke gegevens ontbreken en van welke instantie. Vraag die instantie om een uitkeringsspecificatie. Daarop staan de gegevens die nu ontbreken. Bereken daarna opnieuw.",
+      "basedOn": ["berekeningsstatus", "acties"]
+    },
+    {
+      "id": "loonheffingskorting",
+      "question": "Wat is de loonheffingskorting en waarom maar bij één instantie?",
+      "answer": "Met de loonheffingskorting houdt een instantie minder loonheffing in. U krijgt de heffingskorting maar één keer. Staat hij bij meer dan één instantie aan, dan wordt er te weinig ingehouden. De app laat zien wat er gebeurt als de korting bij maar één instantie aanstaat. Dan wordt er per maand meer ingehouden en hoeft u bij de aanslag minder bij te betalen. Vraag de andere instanties om de korting uit te zetten.",
+      "basedOn": ["meervoudige_loonheffingskorting", "verwacht_saldo"]
+    },
+    {
+      "id": "voorlopige-aanslag",
+      "question": "Wat is een voorlopige aanslag en wat heb ik eraan?",
+      "answer": "Met een voorlopige aanslag betaalt u wat u waarschijnlijk moet bijbetalen al in dit jaar, in termijnen. Dan hoeft u later niet alles in één keer te betalen. Moet u volgens de berekening bijbetalen, dan laat de app zien hoeveel termijnen het zijn en hoe hoog elke termijn ongeveer is. Bekijk bij de Belastingdienst of aanvragen of aanpassen bij u past.",
+      "basedOn": ["verwacht_saldo", "acties"]
+    },
+    {
+      "id": "geen-besluit",
+      "question": "Is de uitkomst wat ik echt moet betalen?",
+      "answer": "Nee. Deze berekening is een hulpmiddel en geen besluit. De Belastingdienst stelt uw belasting vast in de aanslag. Daar kan een ander bedrag uitkomen, bijvoorbeeld als uw inkomsten nog veranderen. De bedragen en percentages voor 2026 zijn nog niet allemaal bevestigd. Krijgt u een nieuwe uitkeringsspecificatie? Bereken het dan opnieuw.",
+      "basedOn": ["berekeningsstatus", "parameters_2026"]
+    },
+    {
+      "id": "niet-berekenbaar",
+      "question": "Waarom kan de app mijn belasting niet berekenen?",
+      "answer": "Dat kan verschillende redenen hebben. U woont volgens de Belastingdienst niet in Nederland. U hebt inkomsten die deze berekening niet kent. Of u hebt niet het hele jaar 2026 de AOW-leeftijd. Voor die situaties kunnen we uw belasting hier niet berekenen. Het kan ook zijn dat er gegevens ontbreken. Bij de uitkomst staat de reden. Past uw situatie niet? Vraag de Belastingdienst om advies.",
+      "basedOn": ["belastingplicht_en_scope", "tariefgroep", "berekeningsstatus", "acties"]
+    },
+    {
+      "id": "contact",
+      "question": "Waar kan ik terecht met vragen?",
+      "answer": "Bij de BelastingTelefoon: 0800-0543, gratis. Maandag tot en met donderdag van 08:00 tot 20:00 uur, vrijdag van 08:00 tot 17:00 uur. Vanuit het buitenland belt u +31 555 385 385."
+    }
+  ]
+}

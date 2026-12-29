@@ -1,0 +1,29 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix prov:         <http://www.w3.org/ns/prov#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+# --- A version of the service catalog: every service of the organisation.
+
+<https://cprmv.open-regels.nl/rules/SC_pv24_2026-12-29_1>
+    a cprmv:ServiceCatalog ;
+    cprmv:id "SC_pv24_2026-12-29_1" ;
+    cprmv:hasMethod cprmvmethods:git-service-repository ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/dienstencatalogus/> ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:publishedOn "2026-12-29"^^xsd:date ;
+    cprmv:hasPart ( <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij2test/> <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ) ;
+    cprmvp:hasServiceDescription <https://cprmv.open-regels.nl/rules/PS_pv24_thuisbatterij2test_2026-03-01_2> ,
+                                 <https://cprmv.open-regels.nl/rules/PS_pv24_thuisbatterij_2026-12-29_1> .
+
+<https://cprmv.open-regels.nl/rules/PS_pv24_thuisbatterij2test_2026-03-01_2>
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij2test/> .
+
+<https://cprmv.open-regels.nl/rules/PS_pv24_thuisbatterij_2026-12-29_1>
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> .
+
+<https://cprmv.open-regels.nl/rules/PS_pv24_thuisbatterij_2026-03-01_3>
+    prov:invalidatedAtTime "2026-12-28T21:39:59.239Z"^^xsd:dateTime ;
+    dct:description "This version lacks the .DMN model"@en .

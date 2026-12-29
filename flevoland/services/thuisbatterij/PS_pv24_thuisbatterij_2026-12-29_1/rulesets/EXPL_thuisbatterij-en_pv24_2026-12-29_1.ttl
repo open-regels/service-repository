@@ -1,0 +1,91 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_thuisbatterij-en_pv24_2026-12-29_1" ;
+    dct:title "Uitleg subsidie thuisbatterij (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-explanation ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,wat> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,voorwaarden> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,budget> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,A04> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,woning.relatie> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,woning.toestemmingVerhuurder> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,energie.rekeningOpEigenNaam> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,persoon.failliet> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,thuisbatterij.kosten> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,RechtOpSubsidieThuisbatterij> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,BehaalbareHoogteSubsidie> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,BerekenBeschikbaarSubsidiePlafond> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,recht> <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,bedrag> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,wat>
+    a cprmv:Rule ;
+    cprmv:id "wat" ;
+    cprmv:definition "What is the subsidy?: The Province of Flevoland pays 25% of the cost of a home battery, excluding VAT. You get at least €750 and at most €1,250. If the battery costs less than €3,000, 25% is less than €750 and you get no subsidy. The scheme is for homeowners and tenants in Flevoland." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,voorwaarden>
+    a cprmv:Rule ;
+    cprmv:id "voorwaarden" ;
+    cprmv:definition "Main conditions: The battery stores 5 to 20 kWh, has a CE mark and is installed within 6 months of the grant. You have solar panels, or bought them recently. You register the battery on energieleveren.nl. Do you rent? Then you need written permission from your landlord." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,budget>
+    a cprmv:Rule ;
+    cprmv:id "budget" ;
+    cprmv:definition "You can apply again in 2027: The maximum number of applications for 2026 has been reached. From early 2027 you can apply again, until 1 October 2027 or until the budget runs out. This calculation shows what you can get if there is budget left: the app does not know how much has already been granted." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,A04>
+    a cprmv:Rule ;
+    cprmv:id "A04" ;
+    cprmv:definition "Place of residence" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,woning.relatie>
+    a cprmv:Rule ;
+    cprmv:id "woning.relatie" ;
+    cprmv:definition "Owned or rented home" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,woning.toestemmingVerhuurder>
+    a cprmv:Rule ;
+    cprmv:id "woning.toestemmingVerhuurder" ;
+    cprmv:definition "Landlord’s permission" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,energie.rekeningOpEigenNaam>
+    a cprmv:Rule ;
+    cprmv:id "energie.rekeningOpEigenNaam" ;
+    cprmv:definition "Energy bill in own name" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,persoon.failliet>
+    a cprmv:Rule ;
+    cprmv:id "persoon.failliet" ;
+    cprmv:definition "Declared bankrupt" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,thuisbatterij.kosten>
+    a cprmv:Rule ;
+    cprmv:id "thuisbatterij.kosten" ;
+    cprmv:definition "Cost of the home battery" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,RechtOpSubsidieThuisbatterij>
+    a cprmv:Rule ;
+    cprmv:id "RechtOpSubsidieThuisbatterij" ;
+    cprmv:definition "Artikel 1 Begripsbepalingen" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,BehaalbareHoogteSubsidie>
+    a cprmv:Rule ;
+    cprmv:id "BehaalbareHoogteSubsidie" ;
+    cprmv:definition "Artikel 5 Hoogte van de subsidie" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,BerekenBeschikbaarSubsidiePlafond>
+    a cprmv:Rule ;
+    cprmv:id "BerekenBeschikbaarSubsidiePlafond" ;
+    cprmv:definition "Artikel 6 Subsidieplafond en verdeelcriteria" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,recht>
+    a cprmv:Rule ;
+    cprmv:id "recht" ;
+    cprmv:definition "The province checks whether your home is in Flevoland, whether you own it or rent with permission, whether the energy bill is in your name and whether you are not bankrupt." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1,bedrag>
+    a cprmv:Rule ;
+    cprmv:id "bedrag" ;
+    cprmv:definition "How much?" .
+
+cprmvmethods:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en ,
+             "pra-explanation"@nl .

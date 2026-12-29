@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_zorgtoeslag-en_oorg12369_2026-12-29_1" ;
+    dct:title "Vragen zorgtoeslag 2026 (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-toeslagen/zorgtoeslag/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wie-kan-zorgtoeslag-krijgen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,vanaf-wanneer-18> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,hoeveel-inkomen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wat-is-toetsingsinkomen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,vermogen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,toeslagpartner> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,hoeveel-krijg-ik> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,buitenland> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,aanvragen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wijzigingen-doorgeven> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,terugbetalen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,gevangenis> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wie-kan-zorgtoeslag-krijgen>
+    a cprmv:Rule ;
+    cprmv:id "wie-kan-zorgtoeslag-krijgen" ;
+    cprmv:definition "You can get a healthcare allowance if you are 18 or older and have Dutch health insurance. If you live in the Netherlands, you must be lawfully resident here. If you live abroad, you can also get it if you are treaty-insured. You are not in prison. And your income and assets are not too high." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,vanaf-wanneer-18>
+    a cprmv:Rule ;
+    cprmv:id "vanaf-wanneer-18" ;
+    cprmv:definition "From the first day of the month after you turn 18. For example, if you turn 18 on 10 March, you can get a healthcare allowance from 1 April. From 18 you also pay the premium for your health insurance yourself." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,hoeveel-inkomen>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-inkomen" ;
+    cprmv:definition "What counts is your assessment income (toetsingsinkomen): roughly your gross yearly income. In this app's rules model, without a benefits partner you get the most, €1,483 a year, up to an income of €26,819. Above that it gets less. From about €37,500 you get nothing. Note: these are the amounts in the rules model. According to belastingdienst.nl, the limit for 2026 is €40,857 without a benefits partner and €51,142 with one." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wat-is-toetsingsinkomen>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-toetsingsinkomen" ;
+    cprmv:definition "Your assessment income is usually your aggregate income (verzamelinkomen) from your income tax return. If you did not file a return, it is roughly your gross salary or benefit for the year. Holiday pay counts, student finance does not. For 2026 you will only know it exactly after the year has ended. So enter the best estimate you can." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,vermogen>
+    a cprmv:Rule ;
+    cprmv:id "vermogen" ;
+    cprmv:definition "Yes. If you have more than €146,011 in assets on 1 January 2026, you get no healthcare allowance. With a benefits partner the limit is €184,633 together. This app does not look at your assets. So if you have more than these amounts, the app's outcome is not right for you." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,toeslagpartner>
+    a cprmv:Rule ;
+    cprmv:id "toeslagpartner" ;
+    cprmv:definition "Not really. The app only calculates for someone without a benefits partner (toeslagpartner). With a benefits partner your incomes are added together, and the standard premium is twice as high. You then apply together for one healthcare allowance. Who your benefits partner is follows from the rules of the Awir: for example your spouse, your registered partner, or someone you live with and have a child with. For your situation, use the trial calculation on belastingdienst.nl/toeslagen." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,hoeveel-krijg-ik>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-krijg-ik" ;
+    cprmv:definition "That depends on your income. The Benefits Agency takes the average cost of health insurance, the standard premium. From that it deducts an amount you can pay yourself, the norm premium. The higher your income, the higher the norm premium. The difference is your healthcare allowance, at most €1,483 a year in the rules model. If the difference is less than €23.50, you get nothing. You get it monthly: about one twelfth of the yearly amount." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,buitenland>
+    a cprmv:Rule ;
+    cprmv:id "buitenland" ;
+    cprmv:definition "Sometimes. For example, if you work in the Netherlands or receive a Dutch pension, and are insured through a treaty because of that, you can get a healthcare allowance. The standard premium is then multiplied by the residence factor (woonlandfactor) of your country. That factor depends on what healthcare costs in that country. So in a country where healthcare is cheaper, you get less." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,aanvragen>
+    a cprmv:Rule ;
+    cprmv:id "aanvragen" ;
+    cprmv:definition "You apply to the Benefits Agency (Dienst Toeslagen), through Mijn toeslagen on belastingdienst.nl. You log in with DigiD. For 2026 you can apply up to and including 31 December 2027. If you apply later in the year, you get the amount for the months that have already passed in one payment. This app does not apply for you." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,wijzigingen-doorgeven>
+    a cprmv:Rule ;
+    cprmv:id "wijzigingen-doorgeven" ;
+    cprmv:definition "Report it within 4 weeks through Mijn toeslagen. For example, if your income goes up or down, if you start living together or separate, or if you move abroad. The Benefits Agency then adjusts your advance. That way you avoid having to pay back a lot later." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,terugbetalen>
+    a cprmv:Rule ;
+    cprmv:id "terugbetalen" ;
+    cprmv:definition "Perhaps. You get an advance every month. Once your income for 2026 is known, the Benefits Agency works out your healthcare allowance for good. If your income was higher than you said, you received too much and have to pay it back. If it was lower, you get extra money. Can you not pay it back in one go? Then you can ask for a payment arrangement." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-en_oorg12369_2026-12-29_1,gevangenis>
+    a cprmv:Rule ;
+    cprmv:id "gevangenis" ;
+    cprmv:definition "No. While you serve a sentence in prison, your health insurance is suspended. You pay no premium and get no healthcare allowance. Report this through Mijn toeslagen. After your release you can get a healthcare allowance again." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

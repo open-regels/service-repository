@@ -1,0 +1,79 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/subsidie-thuisbatterij-flevoland/qa.nl",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/subsidie-thuisbatterij-flevoland",
+  "language": "nl",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "voor-wie",
+      "question": "Voor wie is deze subsidie?",
+      "answer": "Voor inwoners van Flevoland die zelf in hun woning wonen. U bent eigenaar van de woning, of u huurt en de verhuurder geeft schriftelijk toestemming. De energierekening staat op uw naam en u bent niet failliet verklaard. U hebt zonnepanelen, of u hebt ze kort geleden gekocht.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "Provincie woning", "Relatie tot woning", "Toestemming eigenaar", "Naam op energierekening komt overeen", "Aanvrager is failliet"]
+    },
+    {
+      "id": "wat-rekent-de-app-uit",
+      "question": "Wat rekent de app uit?",
+      "answer": "De app kijkt eerst of u de subsidie kunt krijgen. Daarna rekent hij uit hoeveel subsidie u kunt krijgen voor de batterij die u wilt kopen of al hebt gekocht. U ziet ook waarom de uitkomst zo is.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "BehaalbareHoogteSubsidie"]
+    },
+    {
+      "id": "hoeveel-subsidie",
+      "question": "Hoeveel subsidie kan ik krijgen?",
+      "answer": "U krijgt 25% van de kosten van de thuisbatterij, zonder btw. U krijgt maximaal € 1.250. De batterij moet zonder btw minstens € 3.000 kosten, anders krijgt u niets. Een paar voorbeelden: kost de batterij € 4.000, dan krijgt u € 1.000. Kost hij € 6.000, dan krijgt u € 1.250. Kost hij € 2.800, dan krijgt u geen subsidie.",
+      "basedOn": ["BehaalbareHoogteSubsidie", "BerekenBasisHoogteSubsidie", "SubsidieConstantenThuisbatterij", "Gemaakte Kosten"]
+    },
+    {
+      "id": "welke-kosten-tellen-mee",
+      "question": "Welke kosten tellen mee?",
+      "answer": "Alleen de kosten van de thuisbatterij zelf en het installeren ervan, zonder btw. Deze kosten tellen niet mee: de btw, de zonnepanelen, aanpassingen aan de meterkast of aan de aansluiting, en boetes. Vul in de app het bedrag zonder btw in dat op de offerte of de factuur staat.",
+      "basedOn": ["Gemaakte Kosten"]
+    },
+    {
+      "id": "welke-gegevens",
+      "question": "Welke gegevens gebruikt de app?",
+      "answer": "De app gebruikt uw woonplaats uit Mijn gegevens. Daarnaast stelt hij een paar vragen: of u een koopwoning of een huurwoning hebt, of u toestemming hebt van de verhuurder, of de energierekening op uw naam staat, of u failliet bent verklaard en wat de batterij kost. De berekening gebeurt in de app op uw telefoon.",
+      "basedOn": ["Provincie woning", "Relatie tot woning", "Toestemming eigenaar", "Naam op energierekening komt overeen", "Aanvrager is failliet", "Gemaakte Kosten"]
+    },
+    {
+      "id": "ik-huur",
+      "question": "Ik huur mijn woning. Kan ik ook subsidie krijgen?",
+      "answer": "Ja, als de verhuurder u schriftelijk toestemming geeft om een thuisbatterij te plaatsen. In die toestemming staat ook dat u de batterij mag meenemen als u verhuist. Hebt u een lopend energiecontract voor uw adres? Dat is ook nodig.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "Relatie tot woning", "Toestemming eigenaar"]
+    },
+    {
+      "id": "eisen-aan-de-batterij",
+      "question": "Aan welke eisen moet de batterij voldoen?",
+      "answer": "De batterij slaat 5 tot 20 kWh op en heeft een CE-keurmerk. U laat hem binnen 6 maanden na de toekenning installeren. Is het geen stekkerbatterij? Dan installeert een gecertificeerde installateur hem. U registreert de batterij op energieleveren.nl. U gebruikt de batterij vooral voor de stroom van uw eigen zonnepanelen. Let op: deze eisen controleert de app niet. Kijk ze dus zelf na voordat u aanvraagt."
+    },
+    {
+      "id": "energierekening",
+      "question": "Waarom moet de energierekening op mijn naam staan?",
+      "answer": "Bij de aanvraag stuurt u een energierekening mee. Daarop staat dat u stroom teruglevert aan het net. De naam en het adres op die rekening moeten dezelfde zijn als die van u. Hebt u de zonnepanelen kort geleden gekocht en zijn ze nog niet geplaatst? Dan stuurt u de offerte, de factuur en het bewijs van betaling mee.",
+      "basedOn": ["Naam op energierekening komt overeen"]
+    },
+    {
+      "id": "budget-op",
+      "question": "Het budget voor 2026 is op. Wat betekent dat voor mij?",
+      "answer": "Voor 2026 kunt u geen subsidie meer krijgen. Begin 2027 kunt u weer aanvragen, tot en met 1 oktober 2027 of tot het geld op is. De provincie behandelt de aanvragen op volgorde van binnenkomst. Een aanvraag telt pas mee als hij volledig is. De app weet niet hoeveel geld al is toegekend. Hij rekent alsof er nog budget is.",
+      "basedOn": ["BerekenBeschikbaarSubsidiePlafond"]
+    },
+    {
+      "id": "geen-besluit",
+      "question": "Krijg ik de subsidie als de app zegt dat het kan?",
+      "answer": "Nee, niet zeker. De uitkomst is een hulpmiddel en geen besluit. De provincie beslist op uw aanvraag. Dat doet zij binnen 13 weken nadat uw aanvraag volledig is. Krijgt u de subsidie, dan maakt de provincie het hele bedrag binnen een maand daarna in één keer over.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "BehaalbareHoogteSubsidie"]
+    },
+    {
+      "id": "hoe-aanvragen",
+      "question": "Hoe vraag ik de subsidie aan?",
+      "answer": "Met het aanvraagformulier van de provincie Flevoland. Daarbij stuurt u mee: een uittreksel van het Kadaster met de naam en het adres van de eigenaar, een energierekening, de offerte of de factuur van de batterij met het bewijs van betaling, en een verklaring dat u zich aan de regels houdt. Huurt u? Stuur dan ook de toestemming van de verhuurder mee. Op de offerte of factuur staan de leverancier, het merk, het model en hoeveel kWh de batterij opslaat."
+    },
+    {
+      "id": "contact",
+      "question": "Waar kan ik terecht met vragen?",
+      "answer": "Bij de provincie Flevoland. Bel 0320-265265, van maandag tot en met vrijdag van 08:00 tot 17:00 uur. Vanuit het buitenland belt u +31 320 265 265. U kunt ook kijken op flevoland.nl/contact."
+    }
+  ]
+}

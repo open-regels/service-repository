@@ -1,0 +1,21 @@
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+
+<>
+    a dcat:Dataset ;
+    dct:title "Service model package: ISDE: subsidie voor isolatiemaatregelen"@nl ;
+    dct:subject <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> ;
+    dct:hasPart <service-description.ttl> ,
+                <catalog.ttl> ,
+                <organisation.ttl> ,
+                <rulesets/DMN1.3_bereken_isolatie_opties_2026-12-01_23.ttl> ,
+                <rulesets/DMN1.3_bereken_isolatie_opties_2026-12-01_23.dmn> ;
+    dct:references <https://cprmv.open-regels.nl/rules/BWBR0035474_2026-12-22_0> .
+
+<rulesets/DMN1.3_bereken_isolatie_opties_2026-12-01_23.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    dct:format "text/turtle" .
+
+<rulesets/DMN1.3_bereken_isolatie_opties_2026-12-01_23.dmn>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    dct:format "application/xml" .

@@ -1,0 +1,112 @@
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+
+<>
+    a dcat:Dataset ;
+    dct:title "Service model package: Subsidie thuisbatterij"@nl ;
+    dct:subject <https://identifier.overheid.nl/tooi/id/upl/provincie/flevoland/thuisbatterij/> ;
+    dct:hasPart <service-description.ttl> ,
+                <catalog.ttl> ,
+                <organisation.ttl> ,
+                <rulesets/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27.ttl> ,
+                <rulesets/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27.dmn> ,
+                <rulesets/EXPL_thuisbatterij-nl_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-nl_pv24_2026-12-29_1.json> ,
+                <rulesets/EXPL_thuisbatterij-en_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-en_pv24_2026-12-29_1.json> ,
+                <rulesets/EXPL_thuisbatterij-de_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-de_pv24_2026-12-29_1.json> ,
+                <rulesets/EXPL_thuisbatterij-fr_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-fr_pv24_2026-12-29_1.json> ,
+                <rulesets/EXPL_thuisbatterij-es_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-es_pv24_2026-12-29_1.json> ,
+                <rulesets/EXPL_thuisbatterij-el_pv24_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_thuisbatterij-el_pv24_2026-12-29_1.json> ,
+                <rulesets/QA_thuisbatterij-nl_pv24_2026-12-29_1.ttl> ,
+                <rulesets/QA_thuisbatterij-nl_pv24_2026-12-29_1.json> ,
+                <rulesets/QA_thuisbatterij-en_pv24_2026-12-29_1.ttl> ,
+                <rulesets/QA_thuisbatterij-en_pv24_2026-12-29_1.json> ,
+                <rulesets/BIND_thuisbatterij_pv24_2026-12-29_1.ttl> ,
+                <rulesets/BIND_thuisbatterij_pv24_2026-12-29_1.json> ;
+    dct:references <https://cprmv.open-regels.nl/rules/CVDR750157_2> ,
+                   <https://cprmv.open-regels.nl/rules/CVDR698884_1> .
+
+<rulesets/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27> ;
+    dct:format "text/turtle" .
+
+<rulesets/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27.dmn>
+    dct:subject <https://cprmv.open-regels.nl/rules/DMN1.3_RechtOpSubsidieThuisbatterij_2026-12-16_27> ;
+    dct:format "application/xml" .
+
+<rulesets/EXPL_thuisbatterij-nl_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-nl_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-nl_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_thuisbatterij-en_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-en_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-en_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_thuisbatterij-de_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-de_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-de_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-de_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_thuisbatterij-fr_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-fr_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-fr_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-fr_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_thuisbatterij-es_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-es_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-es_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-es_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_thuisbatterij-el_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-el_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_thuisbatterij-el_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_thuisbatterij-el_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_thuisbatterij-nl_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_thuisbatterij-nl_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_thuisbatterij-nl_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_thuisbatterij-nl_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_thuisbatterij-en_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_thuisbatterij-en_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_thuisbatterij-en_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_thuisbatterij-en_pv24_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/BIND_thuisbatterij_pv24_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_thuisbatterij_pv24_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/BIND_thuisbatterij_pv24_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_thuisbatterij_pv24_2026-12-29_1> ;
+    dct:format "application/json" .

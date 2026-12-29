@@ -1,0 +1,79 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/subsidie-thuisbatterij-flevoland/qa.en",
+  "type": "cprmv:QA",
+  "explains": "https://open-regels.github.io/pra/content/services/subsidie-thuisbatterij-flevoland",
+  "language": "en",
+  "reviewStatus": "draft",
+  "questions": [
+    {
+      "id": "voor-wie",
+      "question": "Who is this subsidy for?",
+      "answer": "For residents of Flevoland who live in their own home. You own the home, or you rent it and the landlord gives written permission. The energy bill is in your name and you have not been declared bankrupt. You have solar panels, or you bought them recently.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "Provincie woning", "Relatie tot woning", "Toestemming eigenaar", "Naam op energierekening komt overeen", "Aanvrager is failliet"]
+    },
+    {
+      "id": "wat-rekent-de-app-uit",
+      "question": "What does the app calculate?",
+      "answer": "The app first checks whether you can get the subsidy. It then calculates how much subsidy you can get for the battery you want to buy or have already bought. You also see why the outcome is what it is.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "BehaalbareHoogteSubsidie"]
+    },
+    {
+      "id": "hoeveel-subsidie",
+      "question": "How much subsidy can I get?",
+      "answer": "You get 25% of the cost of the home battery, excluding VAT. You get at most € 1,250. The battery must cost at least € 3,000 excluding VAT, otherwise you get nothing. A few examples: if the battery costs € 4,000, you get € 1,000. If it costs € 6,000, you get € 1,250. If it costs € 2,800, you get no subsidy.",
+      "basedOn": ["BehaalbareHoogteSubsidie", "BerekenBasisHoogteSubsidie", "SubsidieConstantenThuisbatterij", "Gemaakte Kosten"]
+    },
+    {
+      "id": "welke-kosten-tellen-mee",
+      "question": "Which costs count?",
+      "answer": "Only the cost of the home battery itself and its installation, excluding VAT. These costs do not count: the VAT, the solar panels, changes to the meter cupboard or to the connection, and fines. In the app, enter the amount excluding VAT shown on the quote or the invoice.",
+      "basedOn": ["Gemaakte Kosten"]
+    },
+    {
+      "id": "welke-gegevens",
+      "question": "What data does the app use?",
+      "answer": "The app uses your place of residence from My data. It also asks a few questions: whether you own or rent your home, whether you have the landlord's permission, whether the energy bill is in your name, whether you have been declared bankrupt, and what the battery costs. The calculation takes place in the app on your phone.",
+      "basedOn": ["Provincie woning", "Relatie tot woning", "Toestemming eigenaar", "Naam op energierekening komt overeen", "Aanvrager is failliet", "Gemaakte Kosten"]
+    },
+    {
+      "id": "ik-huur",
+      "question": "I rent my home. Can I get the subsidy too?",
+      "answer": "Yes, if the landlord gives you written permission to install a home battery. That permission also states that you may take the battery with you when you move. Do you have a current energy contract for your address? That is also required.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "Relatie tot woning", "Toestemming eigenaar"]
+    },
+    {
+      "id": "eisen-aan-de-batterij",
+      "question": "What requirements must the battery meet?",
+      "answer": "The battery stores 5 to 20 kWh and has a CE mark. You have it installed within 6 months of the award. Is it not a plug-in battery? Then a certified installer installs it. You register the battery on energieleveren.nl. You use the battery mainly for the electricity from your own solar panels. Please note: the app does not check these requirements. So check them yourself before you apply."
+    },
+    {
+      "id": "energierekening",
+      "question": "Why must the energy bill be in my name?",
+      "answer": "When you apply, you send in an energy bill. It shows that you feed electricity back into the grid. The name and address on that bill must be the same as yours. Did you buy the solar panels recently and have they not been installed yet? Then you send in the quote, the invoice and the proof of payment.",
+      "basedOn": ["Naam op energierekening komt overeen"]
+    },
+    {
+      "id": "budget-op",
+      "question": "The budget for 2026 has run out. What does that mean for me?",
+      "answer": "You can no longer get the subsidy for 2026. From early 2027 you can apply again, up to and including 1 October 2027 or until the money runs out. The province handles applications in the order they arrive. An application only counts once it is complete. The app does not know how much money has already been awarded. It calculates as if there is still budget.",
+      "basedOn": ["BerekenBeschikbaarSubsidiePlafond"]
+    },
+    {
+      "id": "geen-besluit",
+      "question": "Will I get the subsidy if the app says I can?",
+      "answer": "No, not for certain. The outcome is a tool, not a decision. The province decides on your application. It does so within 13 weeks after your application is complete. If you get the subsidy, the province pays the full amount in one go within a month after that.",
+      "basedOn": ["RechtOpSubsidieThuisbatterij", "BehaalbareHoogteSubsidie"]
+    },
+    {
+      "id": "hoe-aanvragen",
+      "question": "How do I apply for the subsidy?",
+      "answer": "With the application form of the province of Flevoland. With it, you send: an extract from the Land Registry (Kadaster) with the owner's name and address, an energy bill, the quote or the invoice for the battery with the proof of payment, and a statement that you comply with the rules. Do you rent? Then also send the landlord's permission. The quote or invoice shows the supplier, the brand, the model and how many kWh the battery stores."
+    },
+    {
+      "id": "contact",
+      "question": "Where can I go with questions?",
+      "answer": "To the province of Flevoland. Call 0320-265265, Monday to Friday from 08:00 to 17:00. From abroad, call +31 320 265 265. You can also visit flevoland.nl/contact."
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026/explanation.nl",
+  "type": "cprmv:Explanation",
+  "explains": "https://open-regels.github.io/pra/content/services/zorgtoeslag-2026",
+  "language": "nl",
+  "reviewStatus": "draft",
+  "readingTimeMinutes": 3,
+  "resultTitle": "Uw zorgtoeslag over 2026",
+  "summary": {
+    "output": "eligible",
+    "texts": {
+      "true": {
+        "text": "Volgens deze berekening is uw zorgtoeslag over 2026 {bedrag} per jaar.",
+        "fallback": "U kunt waarschijnlijk zorgtoeslag krijgen. Om het bedrag uit te rekenen is uw toetsingsinkomen nodig."
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "wat",
+      "title": "Wat is zorgtoeslag?",
+      "body": "Zorgtoeslag is een bijdrage in de kosten van uw zorgverzekering. U krijgt het als de premie en het eigen risico veel zijn in verhouding tot uw inkomen. Hoe lager uw inkomen, hoe meer zorgtoeslag. Dienst Toeslagen betaalt de zorgtoeslag elke maand vooraf uit, als voorschot."
+    },
+    {
+      "id": "voorwaarden",
+      "title": "Belangrijkste voorwaarden",
+      "body": "U bent 18 jaar of ouder. U hebt een Nederlandse zorgverzekering, of u woont in het buitenland en bent via een verdrag verzekerd (verdragsgerechtigd). Woont u in Nederland, dan verblijft u hier rechtmatig. U zit niet in de gevangenis. Uw inkomen en uw vermogen zijn niet te hoog."
+    },
+    {
+      "id": "niet-in-berekening",
+      "title": "Wat deze berekening niet meeneemt",
+      "body": "Deze berekening is voor iemand zonder toeslagpartner. Hebt u een toeslagpartner? Dan telt ook het inkomen van uw partner mee en gelden andere bedragen. De app kijkt ook niet naar uw vermogen: is dat op 1 januari 2026 hoger dan € 146.011, dan krijgt u geen zorgtoeslag. En de berekening gaat uit van een heel jaar. Verandert uw situatie in de loop van het jaar, dan kijkt Dienst Toeslagen per maand."
+    },
+    {
+      "id": "voorbeeld",
+      "title": "Dit is een voorbeeld",
+      "body": "Deze berekening is een voorbeeld en nog niet nagekeken. De bedragen in het rekenmodel kunnen afwijken van de officiële bedragen voor 2026. Wilt u zeker weten hoeveel u krijgt? Doe dan de proefberekening op belastingdienst.nl/toeslagen."
+    }
+  ],
+  "values": {
+    "bedrag": {
+      "output": "amountYear",
+      "format": "euro"
+    },
+    "basis": {
+      "output": "jaarbedragToeslagBasis",
+      "format": "euro"
+    },
+    "standaardpremie": {
+      "output": "standaardpremie",
+      "format": "euro"
+    },
+    "woonlandfactor": {
+      "output": "woonlandfactor",
+      "format": "number"
+    },
+    "inkomenBovenDrempel": {
+      "output": "inkomenBovenDrempel",
+      "format": "euro"
+    },
+    "normpremie": {
+      "output": "normpremie",
+      "format": "euro"
+    },
+    "recht": {
+      "output": "eligible",
+      "format": "code",
+      "codes": "janee"
+    },
+    "verzekerd": {
+      "output": "statusRouteOk",
+      "format": "code",
+      "codes": "janee"
+    },
+    "leeftijd": {
+      "output": "rechtgevendeLeeftijd",
+      "format": "code",
+      "codes": "janee"
+    }
+  },
+  "codes": {
+    "janee": {
+      "true": "ja",
+      "false": "nee"
+    }
+  },
+  "status": {
+    "computed": {
+      "title": "Berekend",
+      "body": "Alle gegevens die nodig zijn, zijn er. Het bedrag is een schatting: Dienst Toeslagen stelt het pas vast als uw inkomen over 2026 bekend is."
+    },
+    "indicative": {
+      "title": "Indicatie",
+      "body": "De uitkomst is niet zeker."
+    },
+    "missingData": {
+      "title": "Er ontbreken gegevens",
+      "body": "Beantwoord een paar vragen, dan rekent de app het uit."
+    },
+    "notApplicable": {
+      "title": "Past niet bij uw situatie",
+      "body": "Volgens uw antwoorden kunt u nu geen zorgtoeslag krijgen. Bent u deze maand 18 geworden? Dan kan het vanaf de volgende maand wel."
+    },
+    "error": {
+      "title": "Niet gelukt",
+      "body": "De berekening is niet gelukt. Probeer het later opnieuw."
+    },
+    "rulesUnavailable": {
+      "title": "Regels niet beschikbaar",
+      "body": "De regels van de zorgtoeslag konden niet worden opgehaald. Probeer het later opnieuw."
+    }
+  },
+  "scope": {},
+  "reasons": {},
+  "missing": {
+    "persoon.leeftijdsgroep": "Uw leeftijd",
+    "persoon.woonland": "Het land waar u woont",
+    "persoon.rechtmatigVerblijf": "Rechtmatig verblijf in Nederland",
+    "zorgverzekering.soort": "Uw zorgverzekering",
+    "persoon.gedetineerd": "In de gevangenis",
+    "inkomen.toetsingsinkomen": "Uw toetsingsinkomen over 2026"
+  },
+  "steps": [
+    {
+      "id": "recht",
+      "title": "Kunt u zorgtoeslag krijgen?",
+      "text": "Dienst Toeslagen kijkt of u 18 jaar of ouder bent, of u een Nederlandse zorgverzekering hebt of verdragsgerechtigd bent, of u rechtmatig in Nederland verblijft en of u niet in de gevangenis zit."
+    },
+    {
+      "id": "premie",
+      "title": "Wat kost een zorgverzekering gemiddeld?",
+      "text": {
+        "text": "De standaardpremie is de gemiddelde premie plus het gemiddelde eigen risico. Voor u is dat {standaardpremie} per jaar.",
+        "fallback": "De standaardpremie is de gemiddelde premie plus het gemiddelde eigen risico."
+      }
+    },
+    {
+      "id": "zelf",
+      "title": "Wat kunt u zelf betalen?",
+      "text": {
+        "text": "Bij uw inkomen hoort een bedrag dat u zelf kunt betalen: de normpremie. Voor u is dat {normpremie} per jaar.",
+        "fallback": "Bij uw inkomen hoort een bedrag dat u zelf kunt betalen: de normpremie. Hoe hoger uw inkomen, hoe hoger de normpremie."
+      }
+    },
+    {
+      "id": "bedrag",
+      "title": "Hoeveel zorgtoeslag?",
+      "text": {
+        "text": "U krijgt het verschil tussen de standaardpremie en de normpremie, met een maximum van € 1.483 per jaar. Is het verschil kleiner dan € 23,50, dan krijgt u niets. Voor u is het {bedrag} per jaar.",
+        "fallback": "U krijgt het verschil tussen de standaardpremie en de normpremie, met een maximum van € 1.483 per jaar. Is het verschil kleiner dan € 23,50, dan krijgt u niets."
+      }
+    }
+  ],
+  "scenarios": {},
+  "actions": {},
+  "rules": {
+    "statusRouteOk": {
+      "description": "Bent u verzekerd? U hebt een Nederlandse zorgverzekering en verblijft rechtmatig in Nederland. Of u woont in het buitenland en bent verdragsgerechtigd, of hebt daar een Nederlandse zorgverzekering.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 1, lid 1, onder c; Zorgverzekeringswet, art. 69; Awir, art. 9",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 1 Begripsbepalingen",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Awir, artikel 9 Vreemdelingen",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf4_Artikel9"
+        },
+        {
+          "title": "Zorgverzekeringswet (artikel 69, verdragsgerechtigden)",
+          "uri": "https://wetten.overheid.nl/BWBR0018450/"
+        }
+      ],
+      "outcome": "Verzekerd zoals de regeling vraagt: {verzekerd}"
+    },
+    "rechtgevendeLeeftijd": {
+      "description": "Bent u oud genoeg? U krijgt zorgtoeslag vanaf de eerste dag van de maand na de maand waarin u 18 wordt.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 1, lid 1, onder c; Awir, art. 5",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 1 Begripsbepalingen",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Awir, artikel 5 Wijziging van omstandigheden",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf2_Artikel5"
+        }
+      ],
+      "outcome": "Oud genoeg: {leeftijd}"
+    },
+    "inLeven": {
+      "description": "Zorgtoeslag is er voor wie leeft. De aanspraak wordt per maand bepaald. De app gaat ervan uit dat u leeft: u gebruikt hem zelf.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 2, lid 5",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ]
+    },
+    "rechtOpToeslag": {
+      "description": "Hebt u recht op zorgtoeslag? U bent verzekerd, oud genoeg en zit niet in de gevangenis. Tijdens een gevangenisstraf is uw zorgverzekering geschorst en krijgt u geen zorgtoeslag.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 1, lid 1, onder c en art. 2; Zorgverzekeringswet, art. 24",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 1 Begripsbepalingen",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Wet op de zorgtoeslag, artikel 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ],
+      "outcome": "Recht op zorgtoeslag: {recht}"
+    },
+    "standaardpremie": {
+      "description": "De standaardpremie: de gemiddelde premie plus het gemiddelde eigen risico. In het rekenmodel is dat € 1.987 per jaar. Woont u in het buitenland en bent u verdragsgerechtigd? Dan wordt dit bedrag vermenigvuldigd met de woonlandfactor van uw land.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 4 en 4a",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 4",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel4"
+        },
+        {
+          "title": "Wet op de zorgtoeslag, artikel 4a",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel4a"
+        }
+      ],
+      "outcome": {
+        "text": "Voor u: {standaardpremie} per jaar (woonlandfactor {woonlandfactor}).",
+        "fallback": "Niet berekend."
+      }
+    },
+    "normpremie": {
+      "description": "De normpremie: wat u zelf kunt betalen. In het rekenmodel is dat € 503,93, plus 13,67% van het deel van uw toetsingsinkomen boven het drempelinkomen van € 26.819.",
+      "legalBasis": "Wet op de zorgtoeslag, art. 1, lid 1, onder f en h, en art. 2, lid 2 en 3; Awir, art. 8",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 1 Begripsbepalingen",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel1"
+        },
+        {
+          "title": "Wet op de zorgtoeslag, artikel 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        },
+        {
+          "title": "Awir, artikel 8 Toetsingsinkomen",
+          "uri": "https://wetten.overheid.nl/BWBR0018472/2026-10-01#Hoofdstuk1_Paragraaf3_Artikel8"
+        }
+      ],
+      "outcome": {
+        "text": "Uw inkomen boven het drempelinkomen: {inkomenBovenDrempel}. Uw normpremie: {normpremie} per jaar.",
+        "fallback": "Niet berekend: uw toetsingsinkomen ontbreekt."
+      }
+    },
+    "jaarbedragToeslag": {
+      "description": "Hoeveel zorgtoeslag? Het verschil tussen de standaardpremie en de normpremie. Ten hoogste € 1.483 per jaar. Is het verschil kleiner dan € 23,50, dan wordt er niets uitbetaald (de doelmatigheidsgrens).",
+      "legalBasis": "Wet op de zorgtoeslag, art. 2, lid 1; doelmatigheidsgrens op grond van de Awir",
+      "legalResource": "BWBR0018451",
+      "articles": [
+        {
+          "title": "Wet op de zorgtoeslag, artikel 2",
+          "uri": "https://wetten.overheid.nl/BWBR0018451/2026-01-01#Artikel2"
+        }
+      ],
+      "outcome": {
+        "text": "Verschil: {basis}. Uw zorgtoeslag: {bedrag} per jaar.",
+        "fallback": "Niet berekend."
+      }
+    }
+  },
+  "inputLabels": {
+    "persoon.leeftijdsgroep": "Leeftijd",
+    "persoon.woonland": "Woonland",
+    "persoon.rechtmatigVerblijf": "Rechtmatig verblijf in Nederland",
+    "zorgverzekering.soort": "Soort zorgverzekering",
+    "persoon.gedetineerd": "Gedetineerd",
+    "inkomen.toetsingsinkomen": "Toetsingsinkomen 2026"
+  },
+  "parameterLabels": {}
+}

@@ -1,0 +1,86 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_dakisolatie-en_oorg10117_2026-12-29_1" ;
+    dct:title "Uitleg dakisolatie (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-explanation ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,wat> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,voorwaarden> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,advies> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,combineren> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,budget> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,indicatie> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,dak.isolatie> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,dak.oppervlakte> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,bereken_isolatie_opties> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,extra-isolatie> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,kosten> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,subsidie> <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,besparing> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,wat>
+    a cprmv:Rule ;
+    cprmv:id "wat" ;
+    cprmv:definition "What is the subsidy?: The national government gives a subsidy for insulating your roof. It is called ISDE. RVO runs the scheme. For insulation fitted in 2025 or later, you get €16.25 per m² of roof. You get the subsidy for at most 200 m². The roof you insulate is at least 20 m². The new insulation has an insulation value (Rd value) of at least 3.5." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,voorwaarden>
+    a cprmv:Rule ;
+    cprmv:id "voorwaarden" ;
+    cprmv:definition "Main conditions: You own the home and live in it yourself. The home was built before 2019. You insulate the existing roof, not a new extension or dormer. A construction company fits the insulation: insulating it yourself does not count. First you have the work done, then you apply for the subsidy. You do this within 24 months after the insulation was fitted." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,advies>
+    a cprmv:Rule ;
+    cprmv:id "advies" ;
+    cprmv:definition "Which option do we advise?: You can insulate to different R values: 3, 4, 6 or 8. The higher the value, the thicker the insulation and the better your roof keeps the heat in. We show the cheapest option that gets you a subsidy. That is the option where the new insulation is just enough for the subsidy." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,combineren>
+    a cprmv:Rule ;
+    cprmv:id "combineren" ;
+    cprmv:definition "More subsidy if you combine: Will you take another measure within 24 months, for example wall insulation, floor insulation or a heat pump? Then you get twice as much subsidy per m². Do you choose biobased insulation material, for example made of wood or hemp? Then you get €5 per m² extra. This calculation assumes one measure and ordinary insulation material." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,budget>
+    a cprmv:Rule ;
+    cprmv:id "budget" ;
+    cprmv:definition "You can apply again in 2027: The money for 2026 has run out. From 5 January 2027 you can apply to RVO for a subsidy again. This calculation shows what you can get when there is money available." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,indicatie>
+    a cprmv:Rule ;
+    cprmv:id "indicatie" ;
+    cprmv:definition "This is an indication: The calculation uses fixed prices: €80 per m³ of insulation material and €25 per m² for every 10 cm of insulation fitted. For the saving we use a gas price of €1.40 per m³. A contractor can tell you the real costs. RVO decides whether you get a subsidy and how much. This text is a draft." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,dak.isolatie>
+    a cprmv:Rule ;
+    cprmv:id "dak.isolatie" ;
+    cprmv:definition "How much insulation your roof has now" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,dak.oppervlakte>
+    a cprmv:Rule ;
+    cprmv:id "dak.oppervlakte" ;
+    cprmv:definition "How large your roof is" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,bereken_isolatie_opties>
+    a cprmv:Rule ;
+    cprmv:id "bereken_isolatie_opties" ;
+    cprmv:definition "Article 4.5.2 Granting of subsidies" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,extra-isolatie>
+    a cprmv:Rule ;
+    cprmv:id "extra-isolatie" ;
+    cprmv:definition "How much extra insulation?" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,kosten>
+    a cprmv:Rule ;
+    cprmv:id "kosten" ;
+    cprmv:definition "What does it cost?" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,subsidie>
+    a cprmv:Rule ;
+    cprmv:id "subsidie" ;
+    cprmv:definition "How much subsidy?" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1,besparing>
+    a cprmv:Rule ;
+    cprmv:id "besparing" ;
+    cprmv:definition "What does it save?" .
+
+cprmvmethods:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en ,
+             "pra-explanation"@nl .

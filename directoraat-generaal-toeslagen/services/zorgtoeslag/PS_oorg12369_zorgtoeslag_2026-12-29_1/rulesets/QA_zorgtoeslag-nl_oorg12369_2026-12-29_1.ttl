@@ -1,0 +1,81 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "QA_zorgtoeslag-nl_oorg12369_2026-12-29_1" ;
+    dct:title "Vragen zorgtoeslag 2026 (nl)"@nl ;
+    cprmv:hasMethod cprmvmethods:pra-qa ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-toeslagen/zorgtoeslag/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wie-kan-zorgtoeslag-krijgen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,vanaf-wanneer-18> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,hoeveel-inkomen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wat-is-toetsingsinkomen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,vermogen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,toeslagpartner> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,hoeveel-krijg-ik> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,buitenland> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,aanvragen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wijzigingen-doorgeven> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,terugbetalen> <https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,gevangenis> ) .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wie-kan-zorgtoeslag-krijgen>
+    a cprmv:Rule ;
+    cprmv:id "wie-kan-zorgtoeslag-krijgen" ;
+    cprmv:definition "U kunt zorgtoeslag krijgen als u 18 jaar of ouder bent en een Nederlandse zorgverzekering hebt. Woont u in Nederland, dan moet u hier rechtmatig verblijven. Woont u in het buitenland, dan kan het ook als u verdragsgerechtigd bent. U zit niet in de gevangenis. En uw inkomen en vermogen zijn niet te hoog." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,vanaf-wanneer-18>
+    a cprmv:Rule ;
+    cprmv:id "vanaf-wanneer-18" ;
+    cprmv:definition "Vanaf de eerste dag van de maand nadat u 18 bent geworden. Wordt u bijvoorbeeld op 10 maart 18? Dan kunt u zorgtoeslag krijgen vanaf 1 april. Vanaf uw 18e betaalt u ook zelf premie voor uw zorgverzekering." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,hoeveel-inkomen>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-inkomen" ;
+    cprmv:definition "Het gaat om uw toetsingsinkomen: ongeveer uw bruto jaarinkomen. In het rekenmodel van deze app krijgt u zonder toeslagpartner het meest, € 1.483 per jaar, tot een inkomen van € 26.819. Daarboven wordt het minder. Vanaf ongeveer € 37.500 krijgt u niets meer. Let op: dit zijn de bedragen in het rekenmodel. Volgens belastingdienst.nl is de grens voor 2026 € 40.857 zonder toeslagpartner en € 51.142 met toeslagpartner." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wat-is-toetsingsinkomen>
+    a cprmv:Rule ;
+    cprmv:id "wat-is-toetsingsinkomen" ;
+    cprmv:definition "Uw toetsingsinkomen is meestal uw verzamelinkomen uit de aangifte inkomstenbelasting. Hebt u geen aangifte gedaan, dan is het ongeveer uw bruto loon of uitkering per jaar. Vakantiegeld telt mee, studiefinanciering niet. Voor 2026 weet u het precies pas na afloop van het jaar. Vul daarom een zo goed mogelijke schatting in." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,vermogen>
+    a cprmv:Rule ;
+    cprmv:id "vermogen" ;
+    cprmv:definition "Ja. Hebt u op 1 januari 2026 meer dan € 146.011 vermogen, dan krijgt u geen zorgtoeslag. Met een toeslagpartner is de grens € 184.633 samen. Deze app kijkt niet naar uw vermogen. Hebt u meer dan deze bedragen, dan klopt de uitkomst van de app dus niet voor u." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,toeslagpartner>
+    a cprmv:Rule ;
+    cprmv:id "toeslagpartner" ;
+    cprmv:definition "Niet goed. De app rekent alleen voor iemand zonder toeslagpartner. Met een toeslagpartner telt uw inkomen samen, en is ook de standaardpremie twee keer zo hoog. U vraagt dan samen één zorgtoeslag aan. Wie uw toeslagpartner is, staat in de regels van de Awir: bijvoorbeeld uw echtgenoot, geregistreerd partner, of iemand met wie u samenwoont en een kind hebt. Doe voor uw situatie de proefberekening op belastingdienst.nl/toeslagen." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,hoeveel-krijg-ik>
+    a cprmv:Rule ;
+    cprmv:id "hoeveel-krijg-ik" ;
+    cprmv:definition "Dat hangt af van uw inkomen. Dienst Toeslagen neemt de gemiddelde kosten van een zorgverzekering, de standaardpremie. Daar gaat een bedrag af dat u zelf kunt betalen, de normpremie. Hoe hoger uw inkomen, hoe hoger de normpremie. Het verschil is uw zorgtoeslag, ten hoogste € 1.483 per jaar in het rekenmodel. Is het verschil kleiner dan € 23,50, dan krijgt u niets. U krijgt het per maand: ongeveer een twaalfde van het jaarbedrag." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,buitenland>
+    a cprmv:Rule ;
+    cprmv:id "buitenland" ;
+    cprmv:definition "Soms. Werkt u bijvoorbeeld in Nederland, of krijgt u een Nederlands pensioen, en bent u daardoor via een verdrag verzekerd? Dan kunt u zorgtoeslag krijgen. De standaardpremie wordt dan vermenigvuldigd met de woonlandfactor van uw land. Die factor hangt af van wat zorg in dat land kost. In een land met goedkopere zorg krijgt u dus minder." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,aanvragen>
+    a cprmv:Rule ;
+    cprmv:id "aanvragen" ;
+    cprmv:definition "U vraagt zorgtoeslag aan bij Dienst Toeslagen, via Mijn toeslagen op belastingdienst.nl. U logt in met DigiD. Over 2026 kunt u aanvragen tot en met 31 december 2027. Vraagt u later in het jaar aan, dan krijgt u het bedrag over de maanden die al voorbij zijn in één keer. Deze app vraagt de zorgtoeslag niet voor u aan." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,wijzigingen-doorgeven>
+    a cprmv:Rule ;
+    cprmv:id "wijzigingen-doorgeven" ;
+    cprmv:definition "Geef het binnen 4 weken door via Mijn toeslagen. Bijvoorbeeld als uw inkomen hoger of lager wordt, als u gaat samenwonen of uit elkaar gaat, of als u verhuist naar het buitenland. Dienst Toeslagen past dan uw voorschot aan. Zo voorkomt u dat u later veel moet terugbetalen." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,terugbetalen>
+    a cprmv:Rule ;
+    cprmv:id "terugbetalen" ;
+    cprmv:definition "Misschien. U krijgt elke maand een voorschot. Als uw inkomen over 2026 bekend is, rekent Dienst Toeslagen uw zorgtoeslag definitief uit. Was uw inkomen hoger dan u had opgegeven, dan hebt u te veel gekregen en moet u dat terugbetalen. Was het lager, dan krijgt u geld bij. Kunt u niet in één keer terugbetalen? Dan kunt u een betalingsregeling vragen." .
+
+<https://cprmv.open-regels.nl/rules/QA_zorgtoeslag-nl_oorg12369_2026-12-29_1,gevangenis>
+    a cprmv:Rule ;
+    cprmv:id "gevangenis" ;
+    cprmv:definition "Nee. Zit u een straf uit in een gevangenis, dan is uw zorgverzekering geschorst. U betaalt dan geen premie en krijgt geen zorgtoeslag. Geef dit door via Mijn toeslagen. Na uw vrijlating kunt u weer zorgtoeslag krijgen." .
+
+cprmvmethods:pra-qa
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-qa"@en ,
+             "pra-qa"@nl .

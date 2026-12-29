@@ -1,0 +1,126 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1" ;
+    dct:title "Uitleg zorgtoeslag 2026 (en)"@en ;
+    cprmv:hasMethod cprmvmethods:pra-explanation ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/directoraat-generaal-toeslagen/zorgtoeslag/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_zorgtoeslag_resultaat_2026-12-01_20> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,wat> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,voorwaarden> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,niet-in-berekening> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,voorbeeld> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.leeftijdsgroep> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.woonland> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.rechtmatigVerblijf> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,zorgverzekering.soort> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.gedetineerd> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,inkomen.toetsingsinkomen> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,statusRouteOk> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,rechtgevendeLeeftijd> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,inLeven> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,rechtOpToeslag> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,standaardpremie> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,normpremie> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,jaarbedragToeslag> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,recht> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,premie> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,zelf> <https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,bedrag> ) .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,wat>
+    a cprmv:Rule ;
+    cprmv:id "wat" ;
+    cprmv:definition "What is the healthcare allowance?: The healthcare allowance (zorgtoeslag) is a contribution towards the cost of your health insurance. You get it when the premium and the compulsory excess are high compared to your income. The lower your income, the more allowance you get. The Benefits Agency (Dienst Toeslagen) pays it in advance every month." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,voorwaarden>
+    a cprmv:Rule ;
+    cprmv:id "voorwaarden" ;
+    cprmv:definition "Main conditions: You are 18 or older. You have Dutch health insurance, or you live abroad and are insured through a treaty (verdragsgerechtigd). If you live in the Netherlands, you are lawfully resident here. You are not in prison. Your income and your assets are not too high." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,niet-in-berekening>
+    a cprmv:Rule ;
+    cprmv:id "niet-in-berekening" ;
+    cprmv:definition "What this calculation leaves out: This calculation is for someone without a benefits partner (toeslagpartner). Do you have one? Then your partner's income counts too and other amounts apply. The app does not look at your assets either: if they are more than €146,011 on 1 January 2026, you get no healthcare allowance. And the calculation assumes a whole year. If your situation changes during the year, the Benefits Agency looks at each month separately." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,voorbeeld>
+    a cprmv:Rule ;
+    cprmv:id "voorbeeld" ;
+    cprmv:definition "This is an example: This calculation is an example and has not been checked yet. The amounts in the rules model may differ from the official amounts for 2026. Do you want to know for sure how much you will get? Then use the trial calculation on belastingdienst.nl/toeslagen." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.leeftijdsgroep>
+    a cprmv:Rule ;
+    cprmv:id "persoon.leeftijdsgroep" ;
+    cprmv:definition "Your age" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.woonland>
+    a cprmv:Rule ;
+    cprmv:id "persoon.woonland" ;
+    cprmv:definition "The country you live in" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.rechtmatigVerblijf>
+    a cprmv:Rule ;
+    cprmv:id "persoon.rechtmatigVerblijf" ;
+    cprmv:definition "Lawful residence in the Netherlands" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,zorgverzekering.soort>
+    a cprmv:Rule ;
+    cprmv:id "zorgverzekering.soort" ;
+    cprmv:definition "Your health insurance" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,persoon.gedetineerd>
+    a cprmv:Rule ;
+    cprmv:id "persoon.gedetineerd" ;
+    cprmv:definition "In prison" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,inkomen.toetsingsinkomen>
+    a cprmv:Rule ;
+    cprmv:id "inkomen.toetsingsinkomen" ;
+    cprmv:definition "Your assessment income for 2026" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,statusRouteOk>
+    a cprmv:Rule ;
+    cprmv:id "statusRouteOk" ;
+    cprmv:definition "Healthcare Allowance Act, article 1 Definitions" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,rechtgevendeLeeftijd>
+    a cprmv:Rule ;
+    cprmv:id "rechtgevendeLeeftijd" ;
+    cprmv:definition "Healthcare Allowance Act, article 1 Definitions" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,inLeven>
+    a cprmv:Rule ;
+    cprmv:id "inLeven" ;
+    cprmv:definition "Healthcare Allowance Act, article 2" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,rechtOpToeslag>
+    a cprmv:Rule ;
+    cprmv:id "rechtOpToeslag" ;
+    cprmv:definition "Healthcare Allowance Act, article 1 Definitions" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,standaardpremie>
+    a cprmv:Rule ;
+    cprmv:id "standaardpremie" ;
+    cprmv:definition "Healthcare Allowance Act, article 4" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,normpremie>
+    a cprmv:Rule ;
+    cprmv:id "normpremie" ;
+    cprmv:definition "Healthcare Allowance Act, article 1 Definitions" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,jaarbedragToeslag>
+    a cprmv:Rule ;
+    cprmv:id "jaarbedragToeslag" ;
+    cprmv:definition "Healthcare Allowance Act, article 2" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,recht>
+    a cprmv:Rule ;
+    cprmv:id "recht" ;
+    cprmv:definition "The Benefits Agency checks whether you are 18 or older, whether you have Dutch health insurance or are treaty-insured, whether you are lawfully resident in the Netherlands and whether you are not in prison." .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,premie>
+    a cprmv:Rule ;
+    cprmv:id "premie" ;
+    cprmv:definition "What does health insurance cost on average?" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,zelf>
+    a cprmv:Rule ;
+    cprmv:id "zelf" ;
+    cprmv:definition "What can you pay yourself?" .
+
+<https://cprmv.open-regels.nl/rules/EXPL_zorgtoeslag-en_oorg12369_2026-12-29_1,bedrag>
+    a cprmv:Rule ;
+    cprmv:id "bedrag" ;
+    cprmv:definition "How much?" .
+
+cprmvmethods:pra-explanation
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExplanationMethod ;
+    cprmv:id "pra-explanation"@en ,
+             "pra-explanation"@nl .
