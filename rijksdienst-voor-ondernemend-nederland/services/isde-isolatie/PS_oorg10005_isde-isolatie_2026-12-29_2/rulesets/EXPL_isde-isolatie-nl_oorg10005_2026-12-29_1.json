@@ -1,0 +1,201 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://cprmv.open-regels.nl/rules/EXPL_isde-isolatie-nl_oorg10005_2026-12-29_1",
+  "type": "cprmv:Explanation",
+  "explains": "https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/",
+  "language": "nl",
+  "reviewStatus": "draft",
+  "readingTimeMinutes": 3,
+  "resultTitle": "Uw advies voor dakisolatie",
+  "summary": {
+    "output": "aanbevolen",
+    "texts": {
+      "true": {
+        "text": "Isoleert u uw dak extra, dan kunt u waarschijnlijk {subsidie} subsidie krijgen. Na subsidie kost het ongeveer {nettoKosten}.",
+        "fallback": "Isoleert u uw dak extra, dan kunt u waarschijnlijk subsidie krijgen."
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "wat",
+      "title": "Wat is de subsidie?",
+      "body": "Voor het isoleren van uw dak kunt u subsidie krijgen van de Rijksoverheid. Die heet ISDE. RVO voert de regeling uit. Voor isolatie die u in 2025 of later laat aanbrengen, krijgt u € 16,25 per m² dak. U krijgt subsidie voor maximaal 200 m². Het dak dat u isoleert is minstens 20 m². De nieuwe isolatie heeft een isolatiewaarde (Rd-waarde) van minstens 3,5."
+    },
+    {
+      "id": "voorwaarden",
+      "title": "Belangrijkste voorwaarden",
+      "body": "U bent eigenaar van de woning en u woont er zelf. De woning is gebouwd vóór 2019. U isoleert het dak dat er al is, niet een nieuwe aanbouw of dakkapel. Een bouwbedrijf brengt de isolatie aan: zelf isoleren telt niet mee. Eerst laat u het werk doen, daarna vraagt u de subsidie aan. Dat doet u binnen 24 maanden nadat de isolatie is aangebracht."
+    },
+    {
+      "id": "advies",
+      "title": "Welke keuze adviseren wij?",
+      "body": "U kunt tot verschillende R-waarden isoleren: 3, 4, 6 of 8. Hoe hoger, hoe dikker de isolatie en hoe beter uw dak de warmte vasthoudt. Wij laten de goedkoopste keuze zien waarmee u subsidie kunt krijgen. Dat is de keuze waarbij de nieuwe isolatie net genoeg is voor de subsidie."
+    },
+    {
+      "id": "combineren",
+      "title": "Meer subsidie als u combineert",
+      "body": "Neemt u binnen 24 maanden nog een maatregel, bijvoorbeeld gevelisolatie, vloerisolatie of een warmtepomp? Dan krijgt u twee keer zoveel subsidie per m². Kiest u biobased isolatiemateriaal, bijvoorbeeld van hout of hennep? Dan krijgt u € 5 per m² extra. Deze berekening rekent met één maatregel en gewoon isolatiemateriaal."
+    },
+    {
+      "id": "budget",
+      "title": "Aanvragen kan weer in 2027",
+      "body": "Het geld voor 2026 is op. Vanaf 5 januari 2027 kunt u weer subsidie aanvragen bij RVO. Deze berekening laat zien wat u kunt krijgen als er geld is."
+    },
+    {
+      "id": "indicatie",
+      "title": "Dit is een indicatie",
+      "body": "De berekening gaat uit van vaste prijzen: € 80 per m³ isolatiemateriaal en € 25 per m² voor elke 10 cm isolatie die wordt aangebracht. Voor de besparing rekenen we met een gasprijs van € 1,40 per m³. De echte kosten hoort u van een aannemer. RVO beslist of u subsidie krijgt en hoeveel. Deze tekst is een concept."
+    }
+  ],
+  "values": {
+    "subsidie": {
+      "output": "subsidie",
+      "format": "euro"
+    },
+    "totaleKosten": {
+      "output": "totale_kosten",
+      "format": "euro"
+    },
+    "materiaalKosten": {
+      "output": "materiaal_kosten",
+      "format": "euro"
+    },
+    "installatieKosten": {
+      "output": "installatie_kosten",
+      "format": "euro"
+    },
+    "nettoKosten": {
+      "output": "netto_kosten",
+      "format": "euro"
+    },
+    "besparing": {
+      "output": "besparing_jaar",
+      "format": "euro"
+    },
+    "terugverdientijd": {
+      "output": "terugverdientijd",
+      "format": "number"
+    },
+    "extraDikte": {
+      "output": "extra_dikte_mm",
+      "format": "number"
+    },
+    "deltaR": {
+      "output": "delta_r",
+      "format": "number"
+    },
+    "aanbeveling": {
+      "output": "aanbeveling",
+      "format": "text"
+    }
+  },
+  "codes": {},
+  "status": {
+    "computed": {
+      "title": "Berekend",
+      "body": "Met de gegevens over uw dak hebben we uitgerekend wat isoleren kost en oplevert."
+    },
+    "indicative": {
+      "title": "Indicatie",
+      "body": "De uitkomst is niet zeker."
+    },
+    "missingData": {
+      "title": "Er ontbreken gegevens",
+      "body": "Vertel ons iets over uw dak, dan rekenen we het uit."
+    },
+    "notApplicable": {
+      "title": "Geen subsidie voor uw dak",
+      "body": "Met deze gegevens kunt u geen subsidie voor dakisolatie krijgen. Dat kan zijn omdat uw dak kleiner is dan 20 m². Isoleren kan nog steeds zinvol zijn: het scheelt warmte en geld."
+    },
+    "error": {
+      "title": "Niet gelukt",
+      "body": "Wij kunnen het advies nu niet berekenen. Probeer het later opnieuw."
+    },
+    "rulesUnavailable": {
+      "title": "Regels niet beschikbaar",
+      "body": "De regels voor dit advies konden niet worden opgehaald. Probeer het later opnieuw."
+    }
+  },
+  "scope": {
+    "GEEN_EIGENAAR_BEWONER": "De subsidie is alleen voor eigenaren die zelf in de woning wonen. Huurt u? Vraag dan aan de verhuurder of die het dak wil isoleren.",
+    "WONING_NA_2018": "De subsidie is alleen voor woningen die vóór 2019 zijn gebouwd. Nieuwe woningen zijn al goed geïsoleerd."
+  },
+  "reasons": {},
+  "missing": {
+    "dak.isolatie": "Hoeveel isolatie uw dak nu heeft",
+    "dak.oppervlakte": "Hoe groot uw dak is"
+  },
+  "steps": [
+    {
+      "id": "extra-isolatie",
+      "title": "Hoeveel extra isolatie?",
+      "text": {
+        "text": "Bij de isolatie die u al hebt, komt {extraDikte} mm isolatie. Die heeft een R-waarde van {deltaR}. Voor subsidie moet dat minstens 3,5 zijn.",
+        "fallback": "We kijken hoeveel isolatie er bij moet komen. Voor subsidie heeft de nieuwe isolatie een R-waarde van minstens 3,5."
+      }
+    },
+    {
+      "id": "kosten",
+      "title": "Wat kost het?",
+      "text": {
+        "text": "Het materiaal kost ongeveer {materiaalKosten} en het aanbrengen {installatieKosten}. Samen is dat {totaleKosten}.",
+        "fallback": "We rekenen uit wat het materiaal en het aanbrengen ongeveer kosten."
+      }
+    },
+    {
+      "id": "subsidie",
+      "title": "Hoeveel subsidie?",
+      "text": {
+        "text": "U krijgt € 16,25 per m² dak, voor maximaal 200 m². Voor u is dat {subsidie}. Na subsidie betaalt u ongeveer {nettoKosten}.",
+        "fallback": "U krijgt € 16,25 per m² dak, voor maximaal 200 m²."
+      }
+    },
+    {
+      "id": "besparing",
+      "title": "Wat levert het op?",
+      "text": {
+        "text": "U bespaart ongeveer {besparing} per jaar op gas. Na ongeveer {terugverdientijd} jaar hebt u de kosten terugverdiend.",
+        "fallback": "Met een beter geïsoleerd dak gebruikt u minder gas."
+      }
+    }
+  ],
+  "scenarios": {},
+  "actions": {},
+  "rules": {
+    "bereken_isolatie_opties": {
+      "description": "Kunt u subsidie krijgen voor dakisolatie, en hoeveel? U isoleert minstens 20 m² van het bestaande dak. De nieuwe isolatie heeft een Rd-waarde van minstens 3,5. U krijgt € 16,25 per m², voor maximaal 200 m², en nooit meer dan de kosten. De regeling is voor eigenaren die zelf in een koopwoning wonen. Een bouwbedrijf brengt de isolatie aan. U vraagt de subsidie aan nadat de isolatie is aangebracht, en binnen 24 maanden. De woning is gebouwd vóór 2019.",
+      "legalBasis": "Regeling nationale EZK- en LNV-subsidies, art. 4.5.2 lid 3 onder a, 4.5.4 lid 2 en 3, 4.5.8 lid 2 en 4.5.9 lid 1",
+      "legalResource": "BWBR0035474",
+      "articles": [
+        {
+          "title": "Artikel 4.5.2 Subsidieverstrekking",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.2"
+        },
+        {
+          "title": "Artikel 4.5.4 Hoogte subsidie investeringen voor energiebesparende isolatiemaatregelen en ventilatiemaatregelen",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.4"
+        },
+        {
+          "title": "Artikel 4.5.8 Realisatietermijn",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.8"
+        },
+        {
+          "title": "Artikel 4.5.9 Afwijzingsgronden",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.9"
+        }
+      ],
+      "outcome": {
+        "text": "U kunt {subsidie} subsidie krijgen. {aanbeveling}",
+        "fallback": "Er is geen subsidie berekend."
+      }
+    }
+  },
+  "inputLabels": {
+    "dak.isolatie": "Isolatie van uw dak nu",
+    "dak.oppervlakte": "Oppervlakte van uw dak",
+    "woning.relatie": "Koop- of huurwoning",
+    "woning.gebouwdVoor2019": "Woning gebouwd vóór 2019"
+  },
+  "parameterLabels": {}
+}

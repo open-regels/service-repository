@@ -1,0 +1,62 @@
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+
+<>
+    a dcat:Dataset ;
+    dct:title "Service model package: Dakisolatie: wat levert het op?"@nl ;
+    dct:subject <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ;
+    dct:hasPart <service-description.ttl> ,
+                <catalog.ttl> ,
+                <organisation.ttl> ,
+                <rulesets/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1.json> ,
+                <rulesets/EXPL_dakisolatie-en_oorg10117_2026-12-29_1.ttl> ,
+                <rulesets/EXPL_dakisolatie-en_oorg10117_2026-12-29_1.json> ,
+                <rulesets/QA_dakisolatie-nl_oorg10117_2026-12-29_1.ttl> ,
+                <rulesets/QA_dakisolatie-nl_oorg10117_2026-12-29_1.json> ,
+                <rulesets/QA_dakisolatie-en_oorg10117_2026-12-29_1.ttl> ,
+                <rulesets/QA_dakisolatie-en_oorg10117_2026-12-29_1.json> ,
+                <rulesets/BIND_dakisolatie_oorg10117_2026-12-29_1.ttl> ,
+                <rulesets/BIND_dakisolatie_oorg10117_2026-12-29_1.json> ;
+    dct:references <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ,
+                   <https://cprmv.open-regels.nl/rules/BWBR0035474_2026-12-22_0> .
+
+<rulesets/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/EXPL_dakisolatie-en_oorg10117_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/EXPL_dakisolatie-en_oorg10117_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_dakisolatie-nl_oorg10117_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_dakisolatie-nl_oorg10117_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/QA_dakisolatie-en_oorg10117_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/QA_dakisolatie-en_oorg10117_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1> ;
+    dct:format "application/json" .
+
+<rulesets/BIND_dakisolatie_oorg10117_2026-12-29_1.ttl>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_dakisolatie_oorg10117_2026-12-29_1> ;
+    dct:format "text/turtle" .
+
+<rulesets/BIND_dakisolatie_oorg10117_2026-12-29_1.json>
+    dct:subject <https://cprmv.open-regels.nl/rules/BIND_dakisolatie_oorg10117_2026-12-29_1> ;
+    dct:format "application/json" .

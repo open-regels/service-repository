@@ -1,0 +1,41 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+<https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1>
+    a cprmv:RuleSet ;
+    cprmv:id "BIND_isde-isolatie_oorg10005_2026-12-29_1" ;
+    dct:title "Koppeling ISDE isolatie" ;
+    cprmv:hasMethod cprmvmethods:pra-binding ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> ;
+    cprmv:isBasedOn <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ;
+    cprmv:hasPart ( <https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,dak.isolatie> <https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,dak.oppervlakte> <https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,woning.relatie> <https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,woning.gebouwdVoor2019> ) .
+
+<https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,dak.isolatie>
+    a cprmv:Rule ;
+    cprmv:id "dak.isolatie" ;
+    cprmv:definition "code: GEEN, DUN, MATIG, REDELIJK, GOED" .
+
+<https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,dak.oppervlakte>
+    a cprmv:Rule ;
+    cprmv:id "dak.oppervlakte" ;
+    cprmv:definition "code: M2_TOT_20, M2_20_40, M2_40_60, M2_60_80, M2_80_100, M2_100_150, M2_150_200, M2_MEER_DAN_200" .
+
+<https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,woning.relatie>
+    a cprmv:Rule ;
+    cprmv:id "woning.relatie" ;
+    cprmv:definition "code: EIGENAAR, HUURDER, ANDERS" .
+
+<https://cprmv.open-regels.nl/rules/BIND_isde-isolatie_oorg10005_2026-12-29_1,woning.gebouwdVoor2019>
+    a cprmv:Rule ;
+    cprmv:id "woning.gebouwdVoor2019" ;
+    cprmv:definition "boolean" .
+
+cprmvmethods:pra-binding
+    a cprmv:RuleMethod ;
+    cprmv:methodKind cprmv:ExecutionMethod ;
+    cprmv:id "pra-binding"@en ,
+             "pra-binding"@nl .
