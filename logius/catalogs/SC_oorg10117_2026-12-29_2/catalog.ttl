@@ -1,0 +1,19 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+# --- A version of the service catalog: every service of the organisation.
+
+<https://cprmv.open-regels.nl/rules/SC_oorg10117_2026-12-29_2>
+    a cprmv:ServiceCatalog ;
+    cprmv:id "SC_oorg10117_2026-12-29_2" ;
+    cprmv:hasMethod cprmvmethods:git-service-repository ;
+    cprmv:isOutputOf <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dienstencatalogus/> ;
+    cprmv:validFrom "2026-12-29"^^xsd:date ;
+    cprmv:publishedOn "2026-12-30"^^xsd:date ;
+    cprmv:hasPart ( <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ) ;
+    cprmvp:hasServiceDescription <https://cprmv.open-regels.nl/rules/PS_oorg10117_dakisolatie_2026-12-29_2> .
+
+<https://cprmv.open-regels.nl/rules/PS_oorg10117_dakisolatie_2026-12-29_2>
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> .

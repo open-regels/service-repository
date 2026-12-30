@@ -1,0 +1,64 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg/binding",
+  "type": "pra:DecisionBinding",
+  "explains": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg",
+  "decisionKey": "bereken_isolatie_opties",
+  "decisions": [
+    "bereken_isolatie_opties"
+  ],
+  "fields": [
+    { "id": "dak.isolatie", "type": "code", "options": ["GEEN", "DUN", "MATIG", "REDELIJK", "GOED"] },
+    { "id": "dak.oppervlakte", "type": "code", "options": ["M2_TOT_20", "M2_20_40", "M2_40_60", "M2_60_80", "M2_80_100", "M2_100_150", "M2_150_200", "M2_MEER_DAN_200"] },
+    { "id": "woning.relatie", "type": "code", "options": ["EIGENAAR", "HUURDER", "ANDERS"] },
+    { "id": "woning.gebouwdVoor2019", "type": "boolean" }
+  ],
+  "appliesWhen": [
+    { "input": "eigenaarBewoner", "equals": true, "reason": "GEEN_EIGENAAR_BEWONER" },
+    { "input": "gebouwdVoor2019", "equals": true, "reason": "WONING_NA_2018" }
+  ],
+  "inputs": {
+    "huidige_r_waarde": {
+      "field": "dak.isolatie",
+      "required": true,
+      "map": { "GEEN": 0.4, "DUN": 1.3, "MATIG": 2.0, "REDELIJK": 2.8, "GOED": 3.5 }
+    },
+    "doel_r_waarde": {
+      "field": "dak.isolatie",
+      "map": { "GEEN": 4.0, "DUN": 6.0, "MATIG": 6.0, "REDELIJK": 8.0, "GOED": 8.0 }
+    },
+    "dak_oppervlakte_m2": {
+      "field": "dak.oppervlakte",
+      "required": true,
+      "map": {
+        "M2_TOT_20": 15,
+        "M2_20_40": 30,
+        "M2_40_60": 50,
+        "M2_60_80": 70,
+        "M2_80_100": 90,
+        "M2_100_150": 125,
+        "M2_150_200": 175,
+        "M2_MEER_DAN_200": 220
+      }
+    },
+    "lambda_w_mk": { "constant": 0.035 },
+    "materiaal_cost_per_m3": { "constant": 80 },
+    "install_cost_per_m2_per_100mm": { "constant": 25 },
+    "subsidie_per_m2": { "constant": 16.25 },
+    "subsidie_min_rd": { "constant": 3.5 },
+    "subsidie_min_m2": { "constant": 20 },
+    "subsidie_max_m2": { "constant": 200 },
+    "graaddagen": { "constant": 2900 },
+    "kwh_per_m3_gas": { "constant": 8.8 },
+    "gasprijs_per_m3": { "constant": 1.4 },
+    "eigenaarBewoner": {
+      "field": "woning.relatie",
+      "map": { "EIGENAAR": true, "HUURDER": false, "ANDERS": false }
+    },
+    "gebouwdVoor2019": { "field": "woning.gebouwdVoor2019" }
+  },
+  "outputs": {
+    "inScope": "aanbevolen",
+    "trace": ["aanbevolen", "delta_r", "extra_dikte_mm", "totale_kosten", "subsidie", "netto_kosten", "besparing_jaar", "terugverdientijd"]
+  }
+}

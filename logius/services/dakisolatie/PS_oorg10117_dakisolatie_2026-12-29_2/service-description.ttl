@@ -1,0 +1,107 @@
+@prefix cprmv:        <https://standaarden.open-regels.nl/standards/cprmv/0.4.4#> .
+@prefix cprmvmethods: <https://cprmv.open-regels.nl/0.4.4/methods/> .
+@prefix cprmvp:       <https://standaarden.open-regels.nl/standards/cprmv/proposed#> .
+@prefix cpsv:         <http://purl.org/vocab/cpsv#> .
+@prefix cv:           <http://data.europa.eu/m8g/> .
+@prefix dct:          <http://purl.org/dc/terms/> .
+@prefix dcat:         <http://www.w3.org/ns/dcat#> .
+@prefix time:         <http://www.w3.org/2006/time#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+@prefix top:          <https://identifier.overheid.nl/tooi/def/thes/top/> .
+@prefix lang:         <http://publications.europa.eu/resource/authority/language/> .
+@prefix chan:         <http://data.europa.eu/snb/com-channel/> .
+@prefix locn:         <http://www.w3.org/ns/locn#> .
+@prefix foaf:         <http://xmlns.com/foaf/0.1/> .
+
+# --- This version of the description (written by the publish step).
+
+<https://cprmv.open-regels.nl/rules/PS_oorg10117_dakisolatie_2026-12-29_2>
+    a cprmvp:ServiceDescription ;
+    dct:identifier "PS_oorg10117_dakisolatie_2026-12-29_2" ;
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/> ;
+    dct:issued "2026-12-30"^^xsd:date .
+
+# --- The service description: plain CPSV-AP.
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/>
+    a cpsv:PublicService ;
+    dct:identifier "lvg-dakisolatie" ;
+    dct:title "Dakisolatie: wat levert het op?"@nl ,
+              "Roof insulation: what does it bring?"@en ;
+    dct:description "Voorbeeld (concept): Bekijk wat dakisolatie voor uw woning kan opleveren en of u subsidie (ISDE) kunt krijgen. Een onderdeel van de Wonen-pagina's in MijnOverheid."@nl ,
+                    "Example (draft): see what roof insulation could bring for your home, and whether you can get a subsidy (ISDE). Part of the Wonen pages in MijnOverheid."@en ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10117> ;
+    cv:thematicArea top:c_a6a9eddd ,
+                    top:c_f4f1867a ;
+    dcat:keyword "dakisolatie"@nl ,
+                 "MijnOverheid"@nl ,
+                 "roof insulation"@en ;
+    dct:hasPart <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/contractbeheer> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering> ,
+                <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/ondersteuning> ;
+    cv:hasLegalResource <https://wetten.overheid.nl/BWBR0035474/2026-12-22> ;
+    dct:requires <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> ;
+    cprmvp:requiresDescription <https://cprmv.open-regels.nl/rules/PS_oorg10005_isde-isolatie_2026-12-29_2> ;
+    dct:language lang:NLD ,
+                 lang:ENG .
+
+# --- The versions of the required services this description is pinned to.
+
+<https://cprmv.open-regels.nl/rules/PS_oorg10005_isde-isolatie_2026-12-29_2>
+    a cprmvp:ServiceDescription ;
+    dct:identifier "PS_oorg10005_isde-isolatie_2026-12-29_2" ;
+    cprmvp:describes <https://identifier.overheid.nl/tooi/id/upl/oorg/rijksdienst-voor-ondernemend-nederland/isde-isolatie/> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/contractbeheer>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ContractManagementProcess ;
+    dct:identifier "lvg-dakisolatie-contractbeheer" ;
+    dct:title "Dakisolatie: wat levert het op?: contractbeheer"@nl ;
+    dct:description "Onderhouden van de uitleg, de vragen en de koppeling bij de rekenregels van de ISDE."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10117> ;
+    cpsv:produces <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1> ,
+                  <https://cprmv.open-regels.nl/rules/BIND_dakisolatie_oorg10117_2026-12-29_1> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/BWBR0035474_2026-12-22_0> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering>
+    a cpsv:PublicService ;
+    dct:type cprmvp:ExecutionProcess ;
+    dct:identifier "lvg-dakisolatie-uitvoering" ;
+    dct:title "Dakisolatie: wat levert het op?: uitvoering"@nl ;
+    dct:description "De berekening en uitleg voor dakisolatie, in MijnOverheid."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10117> ;
+    cprmvp:follows <https://cprmv.open-regels.nl/rules/DMN1.3_bereken_isolatie_opties_2026-12-01_23> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-nl_oorg10117_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/EXPL_dakisolatie-en_oorg10117_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/QA_dakisolatie-nl_oorg10117_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/QA_dakisolatie-en_oorg10117_2026-12-29_1> ,
+                   <https://cprmv.open-regels.nl/rules/BIND_dakisolatie_oorg10117_2026-12-29_1> ;
+    cv:hasChannel <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering/kanaal/pa> ;
+    cv:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering/kanaal/pa/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering/kanaal/pa>
+    a cv:Channel ;
+    dct:identifier "pa" ;
+    dct:type chan:c_8106f76d ;
+    cprmvp:channelType cprmvp:PaChannel ;
+    dct:description "Wonen-pagina's in MijnOverheid: dakisolatie."@nl ;
+    cprmvp:contactPoint <https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering/kanaal/pa/contactpunt> .
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/uitvoering/kanaal/pa/contactpunt>
+    a cv:ContactPoint ;
+    cv:contactPage <https://lvg.open-regels.nl/> .
+
+<https://lvg.open-regels.nl/>
+    a foaf:Document .
+
+
+<https://identifier.overheid.nl/tooi/id/upl/oorg/logius/dakisolatie/ondersteuning>
+    a cpsv:PublicService ;
+    dct:type cprmvp:SupportProcess ;
+    dct:identifier "lvg-dakisolatie-ondersteuning" ;
+    dct:title "Dakisolatie: wat levert het op?: ondersteuning"@nl ;
+    dct:description "Vragen over MijnOverheid."@nl ;
+    cv:hasCompetentAuthority <https://identifier.overheid.nl/tooi/id/oorg/oorg10117> .

@@ -1,0 +1,201 @@
+{
+  "@context": "../../context.jsonld",
+  "id": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg/explanation.en",
+  "type": "cprmv:Explanation",
+  "explains": "https://open-regels.github.io/pra/content/services/dakisolatie-lvg",
+  "language": "en",
+  "reviewStatus": "draft",
+  "readingTimeMinutes": 3,
+  "resultTitle": "Your roof insulation advice",
+  "summary": {
+    "output": "aanbevolen",
+    "texts": {
+      "true": {
+        "text": "If you add insulation to your roof, you can probably get {subsidie} in subsidy. After the subsidy, it costs about {nettoKosten}.",
+        "fallback": "If you add insulation to your roof, you can probably get a subsidy."
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "wat",
+      "title": "What is the subsidy?",
+      "body": "The national government gives a subsidy for insulating your roof. It is called ISDE. RVO runs the scheme. For insulation fitted in 2025 or later, you get €16.25 per m² of roof. You get the subsidy for at most 200 m². The roof you insulate is at least 20 m². The new insulation has an insulation value (Rd value) of at least 3.5."
+    },
+    {
+      "id": "voorwaarden",
+      "title": "Main conditions",
+      "body": "You own the home and live in it yourself. The home was built before 2019. You insulate the existing roof, not a new extension or dormer. A construction company fits the insulation: insulating it yourself does not count. First you have the work done, then you apply for the subsidy. You do this within 24 months after the insulation was fitted."
+    },
+    {
+      "id": "advies",
+      "title": "Which option do we advise?",
+      "body": "You can insulate to different R values: 3, 4, 6 or 8. The higher the value, the thicker the insulation and the better your roof keeps the heat in. We show the cheapest option that gets you a subsidy. That is the option where the new insulation is just enough for the subsidy."
+    },
+    {
+      "id": "combineren",
+      "title": "More subsidy if you combine",
+      "body": "Will you take another measure within 24 months, for example wall insulation, floor insulation or a heat pump? Then you get twice as much subsidy per m². Do you choose biobased insulation material, for example made of wood or hemp? Then you get €5 per m² extra. This calculation assumes one measure and ordinary insulation material."
+    },
+    {
+      "id": "budget",
+      "title": "You can apply again in 2027",
+      "body": "The money for 2026 has run out. From 5 January 2027 you can apply to RVO for a subsidy again. This calculation shows what you can get when there is money available."
+    },
+    {
+      "id": "indicatie",
+      "title": "This is an indication",
+      "body": "The calculation uses fixed prices: €80 per m³ of insulation material and €25 per m² for every 10 cm of insulation fitted. For the saving we use a gas price of €1.40 per m³. A contractor can tell you the real costs. RVO decides whether you get a subsidy and how much. This text is a draft."
+    }
+  ],
+  "values": {
+    "subsidie": {
+      "output": "subsidie",
+      "format": "euro"
+    },
+    "totaleKosten": {
+      "output": "totale_kosten",
+      "format": "euro"
+    },
+    "materiaalKosten": {
+      "output": "materiaal_kosten",
+      "format": "euro"
+    },
+    "installatieKosten": {
+      "output": "installatie_kosten",
+      "format": "euro"
+    },
+    "nettoKosten": {
+      "output": "netto_kosten",
+      "format": "euro"
+    },
+    "besparing": {
+      "output": "besparing_jaar",
+      "format": "euro"
+    },
+    "terugverdientijd": {
+      "output": "terugverdientijd",
+      "format": "number"
+    },
+    "extraDikte": {
+      "output": "extra_dikte_mm",
+      "format": "number"
+    },
+    "deltaR": {
+      "output": "delta_r",
+      "format": "number"
+    },
+    "aanbeveling": {
+      "output": "aanbeveling",
+      "format": "text"
+    }
+  },
+  "codes": {},
+  "status": {
+    "computed": {
+      "title": "Calculated",
+      "body": "Using the details of your roof, we have worked out what insulating costs and what it saves."
+    },
+    "indicative": {
+      "title": "Indication",
+      "body": "The outcome is not certain."
+    },
+    "missingData": {
+      "title": "Some details are missing",
+      "body": "Tell us a little about your roof, and we will work it out."
+    },
+    "notApplicable": {
+      "title": "No subsidy for your roof",
+      "body": "With these details you cannot get a subsidy for roof insulation. This may be because your roof is smaller than 20 m². Insulating can still be worthwhile: it keeps heat in and saves money."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "body": "We cannot calculate the advice right now. Please try again later."
+    },
+    "rulesUnavailable": {
+      "title": "Rules not available",
+      "body": "The rules for this advice could not be retrieved. Please try again later."
+    }
+  },
+  "scope": {
+    "GEEN_EIGENAAR_BEWONER": "The subsidy is only for owners who live in the home themselves. Do you rent? Then ask your landlord whether they will insulate the roof.",
+    "WONING_NA_2018": "The subsidy is only for homes built before 2019. New homes are already well insulated."
+  },
+  "reasons": {},
+  "missing": {
+    "dak.isolatie": "How much insulation your roof has now",
+    "dak.oppervlakte": "How large your roof is"
+  },
+  "steps": [
+    {
+      "id": "extra-isolatie",
+      "title": "How much extra insulation?",
+      "text": {
+        "text": "On top of the insulation you already have, {extraDikte} mm of insulation is added. It has an R value of {deltaR}. For the subsidy it must be at least 3.5.",
+        "fallback": "We look at how much insulation needs to be added. For the subsidy, the new insulation has an R value of at least 3.5."
+      }
+    },
+    {
+      "id": "kosten",
+      "title": "What does it cost?",
+      "text": {
+        "text": "The material costs about {materiaalKosten} and fitting it {installatieKosten}. Together that is {totaleKosten}.",
+        "fallback": "We work out roughly what the material and the fitting cost."
+      }
+    },
+    {
+      "id": "subsidie",
+      "title": "How much subsidy?",
+      "text": {
+        "text": "You get €16.25 per m² of roof, for at most 200 m². For you that is {subsidie}. After the subsidy you pay about {nettoKosten}.",
+        "fallback": "You get €16.25 per m² of roof, for at most 200 m²."
+      }
+    },
+    {
+      "id": "besparing",
+      "title": "What does it save?",
+      "text": {
+        "text": "You save about {besparing} a year on gas. After about {terugverdientijd} years you have earned back the costs.",
+        "fallback": "With a better insulated roof you use less gas."
+      }
+    }
+  ],
+  "scenarios": {},
+  "actions": {},
+  "rules": {
+    "bereken_isolatie_opties": {
+      "description": "Can you get a subsidy for roof insulation, and how much? You insulate at least 20 m² of the existing roof. The new insulation has an Rd value of at least 3.5. You get €16.25 per m², for at most 200 m², and never more than the costs. The scheme is for owners who live in an owner-occupied home themselves. A construction company fits the insulation. You apply after the insulation has been fitted, and within 24 months. The home was built before 2019.",
+      "legalBasis": "Regeling nationale EZK- en LNV-subsidies (national EZK and LNV subsidies regulation), art. 4.5.2(3)(a), 4.5.4(2) and (3), 4.5.8(2) and 4.5.9(1)",
+      "legalResource": "BWBR0035474",
+      "articles": [
+        {
+          "title": "Article 4.5.2 Granting of subsidies",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.2"
+        },
+        {
+          "title": "Article 4.5.4 Amount of subsidy for energy-saving insulation and ventilation measures",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.4"
+        },
+        {
+          "title": "Article 4.5.8 Completion period",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.8"
+        },
+        {
+          "title": "Article 4.5.9 Grounds for refusal",
+          "uri": "https://wetten.overheid.nl/BWBR0035474/2026-01-01#Hoofdstuk4_Titeldeel4.5_Artikel4.5.9"
+        }
+      ],
+      "outcome": {
+        "text": "You can get {subsidie} in subsidy. This is the cheapest option that gets you a subsidy.",
+        "fallback": "No subsidy has been calculated."
+      }
+    }
+  },
+  "inputLabels": {
+    "dak.isolatie": "Current roof insulation",
+    "dak.oppervlakte": "Roof area",
+    "woning.relatie": "Owner-occupied or rented home",
+    "woning.gebouwdVoor2019": "Home built before 2019"
+  },
+  "parameterLabels": {}
+}
